@@ -38,7 +38,7 @@ The goal of this lab is to develop hands-on experience with:
 - Investigate incidents
 
 ## Network Diagram
-Coming Soon
+diagrams/Network diagram.png
 
 Screenshots
 Coming Soon

@@ -40,7 +40,7 @@ The goal of this lab is to develop hands-on experience with:
 ## Network Diagram
 diagrams/Network-diagram.png
 
-Screenshots
+## Screenshots
 Coming Soon
 
 ## Lessons Learned

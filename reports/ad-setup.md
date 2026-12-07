@@ -12,4 +12,4 @@ homelab.local
 
 ## Evidence
 
-screenshots/Screenshot2.png
+../screenshots/Screenshot2.png

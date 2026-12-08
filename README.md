@@ -55,7 +55,7 @@ This homelab serves as a personal learning platform for exploring both offensive
 
 ### Kali Linux Attack Machine
 
-![Kali Linux](screenshots/kali-lunx.png)
+![Kali Linux](screenshots/Kali-Network-config.png)
 
 ### Nmap Network Discovery
 
@@ -63,11 +63,11 @@ This homelab serves as a personal learning platform for exploring both offensive
 
 ### Windows Events Logs
 
-![Event Logs](screenshots/event-viewer.png)
+![Event Logs](screenshots/EventCodes.png)
 
 ### SIEM Dashboard
 
-![Splunk Dashboard](screenshots/splunk-dashboard.png)
+![Splunk Dashboard](screenshots/Splunk-Dashboard.png)
 
 ## Lessons Learned
 

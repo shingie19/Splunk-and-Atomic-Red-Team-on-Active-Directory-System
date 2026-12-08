@@ -45,3 +45,22 @@ Coming Soon
 
 ## Lessons Learned
 Coming Soon
+
+## Skills Demonstrated
+
+- Active Directory Administration
+- Windows Security
+- SIEM Engineering
+- Log Analysis
+- Network Security
+- Threat Detection
+- Incident Response
+- Vulnerability Assessment
+
+## Future Plans
+
+- Deploy Wazuh
+- Deploy Microsoft Defender
+- Create More Attack Simulations
+- Build Detection Rules
+- Threat Hunting Exercises

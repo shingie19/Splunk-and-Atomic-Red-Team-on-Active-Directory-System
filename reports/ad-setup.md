@@ -13,4 +13,4 @@ homelab.local
 ## Evidence
 
 ![Evidence](../screenshots/resolved.png)
-![Successful Evidence](../screenshots/Screenshot2.png)
+

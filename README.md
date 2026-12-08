@@ -51,7 +51,7 @@ This homelab serves as a personal learning platform for exploring both offensive
 
 ### Active Directory Domain Controller
 
-![AD Setup](screenshots/ad-users-and-computers.png)
+![AD Setup](screenshots/AD-DS.png)
 
 ### Kali Linux Attack Machine
 

@@ -44,7 +44,19 @@ The goal of this lab is to develop hands-on experience with:
 Coming Soon
 
 ## Lessons Learned
-Coming Soon
+
+Through building and maintaining this homelab, I gained valuable hands-on experience in:
+
+- Designing and configuring virtualized cybersecurity environments.
+- Understanding Active Directory Structure, Users, Groups, and authentication process.
+- Performing network reconnaissance using tools like Nmap.
+- Monitoring and analyzing Windows event logs.
+- Collecting, monitoring, and investigating Windows Event Logs and Sysmon telemetry.
+- Investigating security events and identifying suspicious activity.
+- Identifying failed, successful authentication attempts, and suspicious PowerShell activities.
+- Understanding of log management and centralized monitoring in enterprise security.
+
+This project reinforced the importance of visibility, logging, and contineous monitoring in securing enterprise environments.
 
 ## Skills Demonstrated
 

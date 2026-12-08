@@ -30,18 +30,44 @@ The goal of this lab is to develop hands-on experience with:
 - Nmap
 - Sysmon
 - Splunk
-  
-## Project Goals
 
-- Build an enterprise-like environment
-- Collect system logs
-- Investigate incidents
+## Project Goals
+The primary objective of this project is to build and maintain a realistic cybersecurity homelab that simulates enterprise environments and supports hands-on learning in security operations, system administration, and threat detection.
+The goals of this project are to:
+- Design and deploy a secure virtualized lab environment.
+- Develop practical experience with Windows Server and Active Directory administration.
+- Understand network architecture, segmentation, and security principles.
+- Practice network reconnaissance, vulnerability assessment, and security auditing.
+- Generate and analyze security events in a controlled environment using Atomic Red Team and MITRE ATT&CK Framework .
+- Collect, monitor, and investigate logs using security monitoring tools.
+- Simulate real-world attack scenarios to better understand attacker techniques and defender responses.
+- Build a portfolio of practical cybersecurity projects that demonstrate hands-on experience and continuous learning.
+This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System Administration, and Cybersecurity Analyst roles.
 
 ## Network Diagram
 ![Network Diagram](diagrams/Network-diagram.png)
 
 ## Screenshots
-Coming Soon
+
+### Active Directory Domain Controller
+
+![AD Setup](screenshots/ad-users-and-computers.png)
+
+### Kali Linux Attack Machine
+
+![Kali Linux](screenshots/kali-lunx.png)
+
+### Nmap Network Discovery
+
+![Nmap Scan](screenshots/nmap-scan.png)
+
+### Windows Events Logs
+
+![Event Logs](screenshots/event-viewer.png)
+
+### SIEM Dashboard
+
+![Splunk Dashboard](screenshots/splunk-dashboard.png)
 
 ## Lessons Learned
 
@@ -63,10 +89,8 @@ This project reinforced the importance of visibility, logging, and contineous mo
 - Active Directory Administration
 - Windows Security
 - SIEM Engineering
-- Log Analysis
-- Network Security
-- Threat Detection
-- Incident Response
+- Log Analysis (ie using event IDs to trackdown activities on hosts.
+- Network setting up Security on virtual platforms
 - Vulnerability Assessment
 
 ## Future Plans
@@ -76,3 +100,4 @@ This project reinforced the importance of visibility, logging, and contineous mo
 - Create More Attack Simulations
 - Build Detection Rules
 - Threat Hunting Exercises
+- Creating group policies for users and computers added to the domain.

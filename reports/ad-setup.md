@@ -12,4 +12,4 @@ homelab.local
 
 ## Evidence
 
-![Evidence](./screenshots/Screenshot2.png)
+![Evidence](/screenshots/Screenshot2.png)

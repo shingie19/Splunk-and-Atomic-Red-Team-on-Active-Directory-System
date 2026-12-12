@@ -68,6 +68,10 @@ This homelab serves as a personal learning platform for exploring both offensive
 ### SIEM Dashboard
 
 ![Splunk Dashboard](screenshots/Splunk-Dashboard.png)
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/Splunk-Dashboard.png" alt="Screenshot">
+</details>
 
 ## Lessons Learned
 

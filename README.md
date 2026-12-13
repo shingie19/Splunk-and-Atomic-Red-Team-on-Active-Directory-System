@@ -45,29 +45,45 @@ The goals of this project are to:
 This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System Administration, and Cybersecurity Analyst roles.
 
 ## Network Diagram
-![Network Diagram](diagrams/Network-diagram.png)
+
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/Network-diagram.png" alt="Screenshot">
+</details>
 
 ## Screenshots
 
 ### Active Directory Domain Controller
 
-![AD Setup](screenshots/AD-DS.png)
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/AD-DS.png" alt="Screenshot">
+</details>
+
 
 ### Kali Linux Attack Machine
 
-![Kali Linux](screenshots/Kali-Network-config.png)
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/Kali-Network-config.png" alt="Screenshot">
+</details>
 
 ### Nmap Network Discovery
 
-![Nmap Scan](screenshots/nmap-scan.png)
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/nmap-scan.png" alt="Screenshot">
+</details>
 
 ### Windows Events Logs
 
-![Event Logs](screenshots/EventCodes.png)
+<details>
+  <summery>Click to view screenshot</summery>
+  <img src="screenshots/EventCodes.png" alt="Screenshot">
+</details>
 
 ### SIEM Dashboard
 
-![Splunk Dashboard](screenshots/Splunk-Dashboard.png)
 <details>
   <summery>Click to view screenshot</summery>
   <img src="screenshots/Splunk-Dashboard.png" alt="Screenshot">

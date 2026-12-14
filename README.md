@@ -121,3 +121,4 @@ This project reinforced the importance of visibility, logging, and contineous mo
 - Build Detection Rules
 - Threat Hunting Exercises
 - Creating group policies for users and computers added to the domain.
+- Use a firewall

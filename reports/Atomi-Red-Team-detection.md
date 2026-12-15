@@ -38,7 +38,7 @@ Special privileges assigned.
 
 ### Event IDs showing logon and privilege assignment 
 <details>
-  <summery>This screenshot shows Event IDs which shows logon and privilege assignment </summery>
+  <summery>This screenshot shows Event IDs (4672 and 4624) which shows logon and privilege assignment </summery>
   <br>
   <div>
     <img src= "../screenshots/ART-results.png" alt = "Screenshot" style = "width 50%" >
@@ -46,16 +46,20 @@ Special privileges assigned.
   
 </details>
 
-### Event IDs showing logon and privilege assignment 
+### TestSVC service created 
 <details>
-  <summery>This screenshot shows Event IDs which shows logon and privilege assignment </summery>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
   <br>
   
-  <img src= "../screenshots/ART-results.png" alt = "Screenshot" >
+  <img src= "../screenshots/ART-service.png" alt = "Screenshot" >
 </details>
 
 ## Lessons Learned 
 
-Windows Event ID 4625 is useful for detecting authentication failures and an event id 4624 shows a successful login.
-A large number of failed authentication within a very short period of time shows a brute force attack.
-Windows Sysmon and Splunk can give us a detailed report including the source of a brute force. 
+Account creation is highly detectable via logs
+Privileged accounts increase the risk to the system, hence administrative privileges should be granted only when necessary and reviewed regularly. 
+Successful logons leave evidence and can be discovered through monitoring authentication events.
+Token manipulation can lead to rapid privilege escalation and this can be as dangerous as having the credentials themselves.
+Log Correlation is very important because no single event tells the entire story thus security monitoring should focus on sequences of related events than individual events in isolation. 
+
+

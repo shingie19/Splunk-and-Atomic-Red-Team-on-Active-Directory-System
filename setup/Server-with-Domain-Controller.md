@@ -83,6 +83,7 @@ Roles Installed:
 ### 5. Create users and groups
 <ul>
   <b> Creating User Account</b>
+  
   Before Adding accounts, create folders (OUs) Organizational Units so you can apply Group Policies Cleanly later instead of dumping everything in the default Users container.
   <li>Open Server Manager, click Tools in the top-right corner, and select Active Directory Users and Computers.</li>
   <li>Expand your domain in the left pane.</li>

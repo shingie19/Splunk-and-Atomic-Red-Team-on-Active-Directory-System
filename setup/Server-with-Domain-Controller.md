@@ -41,11 +41,27 @@ Roles Installed:
   <summery>These are the screenshots of configuration of IP and renaming</summery>
   <br>
   <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
+  
   <details>
-  <summery>Editing the IP address </summery>
-  <br>
-  <img src= "../screenshots/AD-Network-Config-Edit.png" alt = "Screenshot" >
-</details>
+    <summery>Editing the IP address </summery>
+    <br>
+    <img src= "../screenshots/AD-Network-Config-Edit.png" alt = "Screenshot" >
+  </details>
+  
+  <details>
+    <summery>Editing the Server Name</summery>
+    <br>
+    <img src= "../screenshots/rename.png" alt = "Screenshot" >
+  </details>
+  
+  <details>
+    <summery>After restart find out if the changes have effected</summery>
+    <br>
+    <img src= "../screenshots/AD-DS.png" alt = "Screenshot" >
+    <img src= "../screenshots/AD-Network-Conf.png" alt = "Screenshot" >
+  </details>
+  
+  
 </details>
 
 ### 3. Install Active Directory

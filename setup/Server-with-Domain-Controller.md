@@ -38,7 +38,10 @@ Roles Installed:
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>
+  <summery>These are the screenshots of configuration of IP and renaming</summery>
+  <br>
   
+  <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
 </details>
 
 ### 3. Install Active Directory
@@ -47,6 +50,12 @@ Roles Installed:
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>
 </ul>
+<details>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <br>
+  
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+</details>
 
 ### 4. Promote server to Domain Controller
 <ul>
@@ -54,6 +63,12 @@ Roles Installed:
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>
 </ul>
+<details>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <br>
+  
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+</details>
 
 ### 5. Create users and groups
 <ul>
@@ -61,6 +76,12 @@ Roles Installed:
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>
 </ul>
+<details>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <br>
+  
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+</details>
 
 ### 6. Install Splunk universal forwarder and configure sysmon
 <ul>
@@ -68,6 +89,12 @@ Roles Installed:
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>
 </ul>
+<details>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <br>
+  
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+</details>
 
 
 ## Lessons Learned

@@ -23,11 +23,10 @@ The failed authentications were from Kali Machine which was the attacker machine
 These failed authentications had the same time stamps.
 ## Evidence
 
-![Multiple Failed Logins](../screenshots/failedlogins.png)
-
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>This screenshot shows the event codes logged into splunk, though our event id of interest is 4625</summery>
   <br>
+  
   <img src= "../screenshots/failedlogins.png" alt = "Screenshot" >
 </details>
 

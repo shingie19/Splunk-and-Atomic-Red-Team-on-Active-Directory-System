@@ -40,8 +40,12 @@ Roles Installed:
 <details>
   <summery>These are the screenshots of configuration of IP and renaming</summery>
   <br>
-  
   <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
+  <details>
+  <summery>Editing the IP address </summery>
+  <br>
+  <img src= "../screenshots/AD-Network-Config-Edit.png" alt = "Screenshot" >
+</details>
 </details>
 
 ### 3. Install Active Directory

@@ -82,10 +82,20 @@ Roles Installed:
 
 ### 5. Create users and groups
 <ul>
-  <b> creating user account</b>
-  <li>Download the Windows server iso file from the official website</li>
-  <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
-  <li>Boot the virtual machine and install the desired operating system</li>
+  <b> Creating User Account</b>
+  Before Adding accounts, create folders (OUs) Organizational Units so you can apply Group Policies Cleanly later instead of dumping everything in the default Users container.
+  <li>Open Server Manager, click Tools in the top-right corner, and select Active Directory Users and Computers.</li>
+  <li>Expand your domain in the left pane.</li>
+  <li>Right click your domain name, hover over New, and select Organizational Unit.</li>
+  <li>Name it and click Ok</li>
+  Now that the Organizational unit is there, now create the User.
+  <li>Right-Click the OU you have created above, hover over New, and click User</li>
+  <li>Fill in the First name, Last name, and User logon name, then click Next</li>
+  <li>Enter the password that meets the complexity rules and choose your password flags
+    <li>Check User must change password at next logon for real employees</li>
+    <li>Or check Password never expires. </li>
+  </li>
+  <li>Click Next, then Finish</li>
 </ul>
 <details>
   <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>

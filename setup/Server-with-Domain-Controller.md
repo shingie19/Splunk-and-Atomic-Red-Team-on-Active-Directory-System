@@ -82,7 +82,7 @@ Roles Installed:
 
 ### 5. Create users and groups
 <ul>
-  <h2>Creating user account</h>
+  <b> creating user account</b>
   <li>Download the Windows server iso file from the official website</li>
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>

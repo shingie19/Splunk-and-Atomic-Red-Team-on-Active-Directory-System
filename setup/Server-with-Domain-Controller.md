@@ -88,13 +88,16 @@ Roles Installed:
   <li>Expand your domain in the left pane.</li>
   <li>Right click your domain name, hover over New, and select Organizational Unit.</li>
   <li>Name it and click Ok</li>
+
+  
   Now that the Organizational unit is there, now create the User.
   <li>Right-Click the OU you have created above, hover over New, and click User</li>
   <li>Fill in the First name, Last name, and User logon name, then click Next</li>
-  <li>Enter the password that meets the complexity rules and choose your password flags
+  <li>Enter the password that meets the complexity rules and choose your password flags</li>
+  <ul>
     <li>Check User must change password at next logon for real employees</li>
     <li>Or check Password never expires. </li>
-  </li>
+  </ul>
   <li>Click Next, then Finish</li>
 </ul>
 <details>

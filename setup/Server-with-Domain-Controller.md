@@ -125,15 +125,34 @@ Roles Installed:
 
 ### 6. Install Splunk universal forwarder and configure sysmon
 <ul>
-  <li>Download the Windows server iso file from the official website</li>
-  <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
-  <li>Boot the virtual machine and install the desired operating system</li>
+  <li>Download the Splunk universal forwarder installer package from the official website</li>
+  <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
+  <li>Create admin credentials, then click Next</li>
+  <li>Configure Deployment Server (optional)</li>
+  <li>Configure Receiving Indexer. Enter the Splunk Enterprise server's IP address or hostname and port 9997, then Click Next.</li>
+  <li>Finish. Click Install, wait until finished installing and it will start automatically, and click Finish.</li>
+  <li>Download the Sysmon file and the sysmonconfig.xml file, then install using the command line.</li>
+  <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
 </ul>
 <details>
-  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <summery>Splunk Installation on server</summery>
   <br>
   
-  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+  <img src= "../screenshots/AD-Splunk-Install1.png" alt = "Screenshot" >
+</details>
+
+<details>
+  <summery>Splunk setting up on server</summery>
+  <br>
+  
+  <img src= "../screenshots/setup.png" alt = "Screenshot" >
+</details>
+
+<details>
+  <summery>Check if Splunk and Sysmon are running</summery>
+  <br>
+  
+  <img src= "../screenshots/AD-Sysmon-Service.png" alt = "Screenshot" >
 </details>
 
 

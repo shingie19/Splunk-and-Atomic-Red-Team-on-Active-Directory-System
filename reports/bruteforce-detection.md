@@ -19,10 +19,17 @@ Simulated multiple failed login attempts against a Windows workstation.
 ## Findings
 
 Multiple failed authentication attempts detected.
-
+The failed authentications were from Kali Machine which was the attacker machine.
+These failed authentications had the same time stamps.
 ## Evidence
 
 ![Multiple Failed Logins](../screenshots/failedlogins.png)
+
+<details>
+  <summery>Click to view screenshot</summery>
+  <br>
+  <img src= "../screenshots/failedlogins.png" alt = "Screenshot" width= "600">
+</details>
 
 ## Lessons Learned 
 

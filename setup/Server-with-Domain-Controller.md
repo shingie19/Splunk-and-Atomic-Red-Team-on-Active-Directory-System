@@ -134,6 +134,8 @@ Roles Installed:
   <li>Download the Sysmon file and the sysmonconfig.xml file, then install using the command line.</li>
   <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
 </ul>
+
+Splunk Installation on server
 <details>
   <summery>Splunk Installation on server</summery>
   <br>
@@ -141,6 +143,7 @@ Roles Installed:
   <img src= "../screenshots/AD-Splunk-Install1.png" alt = "Screenshot" >
 </details>
 
+Splunk setting up on server
 <details>
   <summery>Splunk setting up on server</summery>
   <br>
@@ -148,6 +151,7 @@ Roles Installed:
   <img src= "../screenshots/setup.png" alt = "Screenshot" >
 </details>
 
+Check if Splunk and Sysmon are running
 <details>
   <summery>Check if Splunk and Sysmon are running</summery>
   <br>

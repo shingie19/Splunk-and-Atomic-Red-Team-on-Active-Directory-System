@@ -89,8 +89,8 @@ Roles Installed:
   <li>Expand your domain in the left pane.</li>
   <li>Right click your domain name, hover over New, and select Organizational Unit.</li>
   <li>Name it and click Ok</li>
-
-  
+  <br>
+  </br>
   Now that the Organizational unit is there, now create the User.
   <li>Right-Click the OU you have created above, hover over New, and click User</li>
   <li>Fill in the First name, Last name, and User logon name, then click Next</li>

@@ -58,37 +58,27 @@ Roles Installed:
     <summery>After restart find out if the changes have effected</summery>
     <br>
     <img src= "../screenshots/AD-DS.png" alt = "Screenshot" >
-    <img src= "../screenshots/AD-Network-Conf.png" alt = "Screenshot" >
   </details>
-  
   
 </details>
 
 ### 3. Install Active Directory
 <ul>
-  <li>Download the Windows server iso file from the official website</li>
-  <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
-  <li>Boot the virtual machine and install the desired operating system</li>
+  <li>Open Server Manager, click Manage in the top-right corner, and choose Add Roles and Features</li>
+  <li>Click Next on Before you begin, keep Role-based or feature-based installation selected, and click Next</li>
+  <li>Pick your server from the server pool and click Next</li>
+  <li>Check Active Directory Domain Services under Server Roles, then click Add Features when promoted for the management tools</li>
 </ul>
-<details>
-  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
-  <br>
-  
-  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
-</details>
+
 
 ### 4. Promote server to Domain Controller
 <ul>
-  <li>Download the Windows server iso file from the official website</li>
-  <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
-  <li>Boot the virtual machine and install the desired operating system</li>
+  <li>Once the role finishes installing, click the notification flag in Server Manager and select Promote this server to a domain controller.</li>
+  <li>Choose Add a new forest (for a brand-new domain) and enter your Root domain name.</li>
+  <li>Pick your Forest and Domain functional levels, enter a strong Directory Services Restore Mode (DSRM) password, and click Next</li>
+  <li>Click Next through the DNS options, NetBIOS name, and database/log/SYSVOL paths(or adjust them if needed.</li>
+  <li>Wait for the Prerequisites Check to pass, then click Install-the server will automatically reboot once finished.</li>
 </ul>
-<details>
-  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
-  <br>
-  
-  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
-</details>
 
 ### 5. Create users and groups
 <ul>

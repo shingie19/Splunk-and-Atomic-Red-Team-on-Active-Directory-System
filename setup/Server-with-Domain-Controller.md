@@ -161,8 +161,9 @@ Check if Splunk and Sysmon are running
 
 
 ## Lessons Learned
-
-Understanding how Domain Controllers manage authentication and authorization.
-Pre-Flight Configuration Matters: Setting a static IP, proper DNS settings, and the final server hostname before promoting a server to a Domain Controller prevents messy DNS mismatches and domain trust errors later.
-DNS is the Backbone of AD: Active Directory relies heavily on DNS for service discovery (SRV records). When AD DS is promoted, it automatically integrates DNS to let client machines locate the domain controller.
-Structured Hierarchy (OUs vs. Groups): Organizational Units (OUs) act as containers for organization and applying Group Policy Objects (GPOs), while Security Groups are built specifically for assigning permissions to shared resources and applications.
+<ul>
+  <li>Understanding how Domain Controllers manage authentication and authorization.</li>
+  <li>Pre-Flight Configuration Matters: Setting a static IP, proper DNS settings, and the final server hostname before promoting a server to a Domain Controller prevents messy DNS mismatches and domain trust errors later.   </li>
+  <li>DNS is the Backbone of AD: Active Directory relies heavily on DNS for service discovery (SRV records). When AD DS is promoted, it automatically integrates DNS to let client machines locate the domain controller.</li>
+  <li>Structured Hierarchy (OUs vs. Groups): Organizational Units (OUs) act as containers for organization and applying Group Policy Objects (GPOs), while Security Groups are built specifically for assigning permissions to shared resources and applications.</li>
+</ul>

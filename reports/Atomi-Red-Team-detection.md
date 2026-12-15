@@ -33,6 +33,7 @@ Special privileges assigned.
   <br>
   
   <img src= "../screenshots/ART-results-Newuser.png" alt = "Screenshot" >
+  <img src= "../screenshots/ART-results-nu.png" alt = "Screenshot" style = "width 50%" >
 </details>
 
 ### Event IDs showing logon and privilege assignment 
@@ -41,7 +42,6 @@ Special privileges assigned.
   <br>
   <div>
     <img src= "../screenshots/ART-results.png" alt = "Screenshot" style = "width 50%" >
-    <img src= "../screenshots/ART-results-nu.png" alt = "Screenshot" style = "width 50%" >
   </div>
   
 </details>

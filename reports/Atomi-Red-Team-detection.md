@@ -1,4 +1,4 @@
-<img width="1454" height="972" alt="ART-results-Newuser" src="https://github.com/user-attachments/assets/ecae6168-256c-4760-bfa9-ad368e5141ac" /># Atomic Red Team
+# Atomic Red Team
 
 ## Scenario
 

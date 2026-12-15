@@ -3,6 +3,7 @@
 ## Scenario
 
 Ran MITRE ATT&CK techniques T1136.001 to create local account.
+
 Ran MITRE ATT&CK techniques T1134.001 to create a Token Impersonation or Theft.
 
 ## Tools Used 

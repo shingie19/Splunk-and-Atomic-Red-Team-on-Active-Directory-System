@@ -95,7 +95,7 @@ Roles Installed:
 </details>
 
 <ul>
-  ### Creating user account
+  Creating user account
   <li>Download the Windows server iso file from the official website</li>
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>

@@ -30,7 +30,18 @@ These failed authentications had the same time stamps.
   <img src= "../screenshots/failedlogins.png" alt = "Screenshot" >
 </details>
 
+### Source of failed authentication 
+<details>
+  <summery>This screenshot shows an event selected of the failed authentication showing the source and its IP address  </summery>
+  <br>
+  
+  <img src= "../screenshots/source.png" alt = "Screenshot" >
+</details>
+
 ## Lessons Learned 
 
-Windows Event ID 4625 is useful for detecting authentication failures.
+Windows Event ID 4625 is useful for detecting authentication failures and an event id 4624 shows a successful login.
+A large number of failed authentication within a very short period of time shows a brute force attack.
+Windows Sysmon and Splunk can give us a detailed report including the source of a brute force. 
+
 

@@ -82,6 +82,20 @@ Roles Installed:
 
 ### 5. Create users and groups
 <ul>
+  <h1>Creating user account</h1>
+  <li>Download the Windows server iso file from the official website</li>
+  <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
+  <li>Boot the virtual machine and install the desired operating system</li>
+</ul>
+<details>
+  <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
+  <br>
+  
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
+</details>
+
+<ul>
+  <h1>Creating user account</h1>
   <li>Download the Windows server iso file from the official website</li>
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>

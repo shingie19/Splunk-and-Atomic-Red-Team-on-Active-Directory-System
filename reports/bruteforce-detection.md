@@ -28,7 +28,7 @@ These failed authentications had the same time stamps.
 <details>
   <summery>Click to view screenshot</summery>
   <br>
-  <img src= "../screenshots/failedlogins.png" alt = "Screenshot" width= "600">
+  <img src= "../screenshots/failedlogins.png" alt = "Screenshot" >
 </details>
 
 ## Lessons Learned 

@@ -51,7 +51,7 @@ Special privileges assigned.
   <summery>This screenshot shows Event of TestSVC service after running T1134.001 </summery>
   <br>
   
-  <img src= "../screenshots/ART-service.png" alt = "Screenshot" >
+  <img src= "../screenshots/ART1.png" alt = "Screenshot" >
 </details>
 
 ## Lessons Learned 

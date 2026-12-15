@@ -137,7 +137,7 @@ Roles Installed:
 
 Splunk Installation on server
 <details>
-  <summery>Splunk Installation on server</summery>
+  <summery>Screenshot</summery>
   <br>
   
   <img src= "../screenshots/AD-Splunk-Install1.png" alt = "Screenshot" >
@@ -145,7 +145,7 @@ Splunk Installation on server
 
 Splunk setting up on server
 <details>
-  <summery>Splunk setting up on server</summery>
+  <summery>Screenshot</summery>
   <br>
   
   <img src= "../screenshots/setup.png" alt = "Screenshot" >
@@ -153,7 +153,7 @@ Splunk setting up on server
 
 Check if Splunk and Sysmon are running
 <details>
-  <summery>Check if Splunk and Sysmon are running</summery>
+  <summery>Screenshot</summery>
   <br>
   
   <img src= "../screenshots/AD-Sysmon-Service.png" alt = "Screenshot" >

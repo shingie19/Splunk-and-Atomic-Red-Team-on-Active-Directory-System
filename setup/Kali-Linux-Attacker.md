@@ -35,7 +35,7 @@ Softwares Installed:
 <details>
   <summery>These are the screenshots of configuration of IP </summery>
   <br>
-  <img src= "../screenshots/Kalinetset.png" alt = "Screenshot" >
+  <img src= "../screenshots/Kalinet-set.png" alt = "Screenshot" >
   
   <details>
     <summery>Checking the IP settings for the Kali machine </summery>

@@ -17,8 +17,9 @@ Sofwares Installed:
 1. Install Windows 10
 2. Configure static IP and change name to the desired one 
 4. Install Splunk Universal Forwarder and configure Sysmon
-5. Allow remote assistance and access
-6. Install Atomic Red Team and perform the simulation.
+5. Add the machine to the domain
+6. Allow remote assistance and access
+7. Install Atomic Red Team and perform the simulation.
 
 
 ## Step by Step of the configurations
@@ -33,8 +34,9 @@ Sofwares Installed:
 ### 2. Configure static IP and rename the server
 <ul>
   <li>Check the current IP address assigned to the server by the DHCP server using the "ipconfig" command </li>
-  <li>Now configure the preferred static IP using the server manager, change from dynamic DHCP to static IP configuration settings </li>
-  <li>Also use the Server Manager interface to change the computer name</li>
+  <li>Now configure the preferred static IP using the networksettings manager, change from dynamic DHCP to static IP configuration settings </li>
+  <li>Use the advanced system settings to change the computer name</li>
+  <li>Add the windows 10 machine to the domain</li>
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>

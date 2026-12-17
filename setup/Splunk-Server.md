@@ -1,40 +1,34 @@
-### Splunk Server on Ubuntu
-# Windows 10 Target-PC
+#Splunk Server on Ubuntu
 
 ## Machine Details
 
-Hostname: Target-PC
+Hostname: Ubuntu
 
 Operating System:
-Windows 10
-
+Ubuntu
 Sofwares Installed:
-- Splunk Universal Forwarder
-- Sysmon
-- Atomic Red Team
+- Splunk Server
 
 ## Configuration Steps
 
-1. Install Windows 10
+1. Install Ubuntu
 2. Configure static IP and change name to the desired one 
-3. Add the windows 10 machine to the domain
-4. Install Splunk Universal Forwarder and configure Sysmon
-5. Allow remote assistance and access
-6. Install Atomic Red Team.
+3. Install and configure Splunk Server
+
 
 
 ## Step by Step of the configurations
 
-### 1. Install Windows 10
+### 1. Install Ubuntu
 <ul>
-  <li>Download the Windows 10 iso file from the official website</li>
+  <li>Download the Ubuntu iso file from the official website</li>
   <li>Prepare the virtual and allocate the required requirements for the Operating System, Check the system requirements from the official website</li>
   <li>Boot the virtual machine and install the desired operating system</li>
 </ul>
 
-### 2. Configure static IP and rename the server
+### 2. Configure static IP 
 <ul>
-  <li>Check the current IP address assigned to the server by the DHCP server using the "ipconfig" command </li>
+  <li>Check the current IP address assigned to the server by the DHCP server using the "ifconfig" command </li>
   <li>Now configure the preferred static IP using the networksettings manager, change from dynamic DHCP to static IP configuration settings </li>
   <li>Use the advanced system settings to change the computer name</li>
   <li>Also using the advanced system settings and enable remote assistance</li>

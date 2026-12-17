@@ -141,6 +141,5 @@ Sofwares Installed:
 ## Lessons Learned
 <ul>
   <li>For a successful installation of the Atomic Red Team, I had to disable the Windows defender </li>
-  <li></li>
 </ul>
 

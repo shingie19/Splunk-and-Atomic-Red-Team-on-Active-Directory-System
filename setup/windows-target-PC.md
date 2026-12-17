@@ -68,7 +68,7 @@ Sofwares Installed:
   <li>Confirm Windows 10 can reach the domain controller on the same network/subnet</li>
   <li>Set the Windows 10 adapter's Preferred DNS server to the Domain Controller's IP address</li>
   <li>Test connectivity in the Command Prompt using: ipconfig /all;ping (DC-ip); nslookup (domain) </li>
-  <li>After all this, Press *Win+R*, type sysdm.cpl, and press *Enter*</li>
+  <li>After all this, Press <b>Win+R</b>, type sysdm.cpl, and press <b>Enter</b></li>
 </ul>
 
 

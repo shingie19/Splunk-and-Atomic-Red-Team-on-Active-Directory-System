@@ -130,59 +130,13 @@ Sofwares Installed:
       $PSDefaultParameterValues["Invoke-AtomicTest:PathToAtomicsFolder"] = "$HOME\atomic-red-team-master\atomics" 
     </i>
   </li>
+  <li>When prompted to install or trust PSGallery, enter <b>Y</b></li>
 </ul>
 <details>
-  <summery>The screenshots for OU and user creation</summery>
+  <summery>The screenshot shows part of the installation of Atomic Red Team on Windows 10</summery>
   <br>
-  
-  <img src= "../screenshots/AD-add.png" alt = "Screenshot" >
-
-  <details>
-  <summery>The screenshots of the created user john doe</summery>
-  <br>
-  
-  <img src= "../screenshots/createduser-jd.png" alt = "Screenshot" >
-  </details>
-
+  <img src= "../screenshots/ART.png" alt = "Screenshot" >
 </details>
-
-
-### 6. Install Splunk universal forwarder and configure sysmon
-<ul>
-  <li>Download the Splunk universal forwarder installer package from the official website</li>
-  <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
-  <li>Create admin credentials, then click Next</li>
-  <li>Configure Deployment Server (optional)</li>
-  <li>Configure Receiving Indexer. Enter the Splunk Enterprise server's IP address or hostname and port 9997, then Click Next.</li>
-  <li>Finish. Click Install, wait until finished installing and it will start automatically, and click Finish.</li>
-  <li>Download the Sysmon file and the sysmonconfig.xml file, then install using the command line.</li>
-  <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
-</ul>
-
-Splunk Installation on server
-<details>
-  <summery>Screenshot</summery>
-  <br>
-  
-  <img src= "../screenshots/AD-Splunk-Install1.png" alt = "Screenshot" >
-</details>
-
-Splunk setting up on server
-<details>
-  <summery>Screenshot</summery>
-  <br>
-  
-  <img src= "../screenshots/setup.png" alt = "Screenshot" >
-</details>
-
-Check if Splunk and Sysmon are running
-<details>
-  <summery>Screenshot</summery>
-  <br>
-  
-  <img src= "../screenshots/AD-Sysmon-Service.png" alt = "Screenshot" >
-</details>
-
 
 ## Lessons Learned
 <ul>

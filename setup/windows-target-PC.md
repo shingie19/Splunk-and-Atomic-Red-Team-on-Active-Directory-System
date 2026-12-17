@@ -16,10 +16,10 @@ Sofwares Installed:
 
 1. Install Windows 10
 2. Configure static IP and change name to the desired one 
+3. Add the windows 10 machine to the domain
 4. Install Splunk Universal Forwarder and configure Sysmon
-5. Add the machine to the domain
-6. Allow remote assistance and access
-7. Install Atomic Red Team and perform the simulation.
+5. Allow remote assistance and access
+6. Install Atomic Red Team and perform the simulation.
 
 
 ## Step by Step of the configurations
@@ -67,16 +67,26 @@ Sofwares Installed:
 <ul>
   <li>Confirm Windows 10 can reach the domain controller on the same network/subnet</li>
   <li>Set the Windows 10 adapter's Preferred DNS server to the Domain Controller's IP address</li>
-  <li>Test connectivity in the Command Prompt using: ipconfig /all;ping (DC-ip); nslookup (domain) </li>
+  <li>Test connectivity in the Command Prompt using: ipconfig /all; ping (DC-ip); nslookup (domain) </li>
   <li>After all this, Press <b>Win+R</b>, type sysdm.cpl, and press <b>Enter</b></li>
   <li>On the <b>Computer Name</b> tab, click <b>Change</b></li>
   <li>Under <b>Member of</b>, choose <b>Domain</b> and enter the domain name you want to join</li>
   <li>Click <b>Ok</b>, enter the domain credentials when prompted, and click <b>Ok</b> on the welcome message</li>
   <li>Restart the PC</li>
 </ul>
+<details>
+    <summery>Configuring a static IP on the Windows 10 machine</summery>
+    <br>
+    <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
+    <details>
+    <summery>After domain joining with a successful message</summery>
+    <br>
+    <img src= "../screenshots/Join-Domain.png" alt = "Screenshot" >
+    </details>
+  </details>
 
 
-### 4. Promote server to Domain Controller
+### 4. Install Splunk and Sysmon  
 <ul>
   <li>Once the role finishes installing, click the notification flag in Server Manager and select Promote this server to a domain controller.</li>
   <li>Choose Add a new forest (for a brand-new domain) and enter your Root domain name.</li>

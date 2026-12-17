@@ -118,10 +118,15 @@ Sofwares Installed:
     <br>
     <i>
       Install-Module -Name invoke-atomicredteam,powershell-yaml -Scope CurrentUser
+      <br>
       Import-Module invoke-atomicredteam
+      <br>
       Set-Location $HOME
+      <br>
       Invoke-WebRequest -Uri "https://github.com/redcanaryco/atomic-red-team/archive/refs/heads/master.zip" -OutFile "atomic-red-team.zip"
+      <br>
       Expand-Archive -Path "atomic-red-team.zip" -DestinationPath "$HOME" -Force
+      <br>
       $PSDefaultParameterValues["Invoke-AtomicTest:PathToAtomicsFolder"] = "$HOME\atomic-red-team-master\atomics" 
     </i>
   </li>

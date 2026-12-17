@@ -114,14 +114,15 @@ Sofwares Installed:
 ### 5. Install Atomic Red Team.
 <ul>
   <li>Open windows poershel as <b>Administrator</b></li>
-  <li>
-    Copy and Paste the following code:
-    Install-Module -Name invoke-atomicredteam,powershell-yaml -Scope CurrentUser
-    Import-Module invoke-atomicredteam
-    Set-Location $HOME
-    Invoke-WebRequest -Uri "https://github.com/redcanaryco/atomic-red-team/archive/refs/heads/master.zip" -OutFile "atomic-red-team.zip"
-    Expand-Archive -Path "atomic-red-team.zip" -DestinationPath "$HOME" -Force
-    $PSDefaultParameterValues["Invoke-AtomicTest:PathToAtomicsFolder"] = "$HOME\atomic-red-team-master\atomics" 
+  <li>Copy and Paste the following code:
+    <i>
+      Install-Module -Name invoke-atomicredteam,powershell-yaml -Scope CurrentUser
+      Import-Module invoke-atomicredteam
+      Set-Location $HOME
+      Invoke-WebRequest -Uri "https://github.com/redcanaryco/atomic-red-team/archive/refs/heads/master.zip" -OutFile "atomic-red-team.zip"
+      Expand-Archive -Path "atomic-red-team.zip" -DestinationPath "$HOME" -Force
+      $PSDefaultParameterValues["Invoke-AtomicTest:PathToAtomicsFolder"] = "$HOME\atomic-red-team-master\atomics" 
+    </i>
   </li>
 </ul>
 <details>

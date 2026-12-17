@@ -29,63 +29,22 @@ Sofwares Installed:
 ### 2. Configure static IP 
 <ul>
   <li>Check the current IP address assigned to the server by the DHCP server using the "ifconfig" command </li>
-  <li>Now configure the preferred static IP using the networksettings manager, change from dynamic DHCP to static IP configuration settings </li>
-  <li>Use the advanced system settings to change the computer name</li>
-  <li>Also using the advanced system settings and enable remote assistance</li>
-  <li>Restart the server to effect the changes</li>
+  <li>Find and choose the interface to edit</li>
+  <li>Using nano edit the /etc/netplan/installer-config.yaml add the appropriate configurations then save and exit nano</li>
+  <li>Test connectivity to the internet and other devices using the ping </li>
 </ul>
 <details>
-  <summery>These are the screenshots of configuration of IP and renaming</summery>
+  <summery>These are the screenshots of nano being used on editing network configuration of an interface.</summery>
   <br>
-  <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
+  <img src= "../screenshots/Ubuntu-network-IP.png" alt = "Screenshot" >
   
   <details>
-    <summery>Editing the IP address </summery>
+    <summery>Check IP configuration of the Ubuntu machine using 'ifconfig'</summery>
     <br>
-    <img src= "../screenshots/AD-Network-Config-Edit.png" alt = "Screenshot" >
+    <img src= "../screenshots/Ubuntu-Network-Config.png" alt = "Screenshot" >
   </details>
   
-  <details>
-    <summery>Editing the Server Name</summery>
-    <br>
-    <img src= "../screenshots/rename.png" alt = "Screenshot" >
-  </details>
-  
-  <details>
-    <summery>After restart find out if the changes have effected</summery>
-    <br>
-    <img src= "../screenshots/AD-DS.png" alt = "Screenshot" >
-  </details>
-  <details>
-    <summery>The screenshot for remote access configuration</summery>
-    <br>
-    <img src= "../screenshots/Win10-remote.png" alt = "Screenshot" >
-  </details>
-  
-</details>
-
-### 3. Add the windows 10 machine to the domain
-<ul>
-  <li>Confirm Windows 10 can reach the domain controller on the same network/subnet</li>
-  <li>Set the Windows 10 adapter's Preferred DNS server to the Domain Controller's IP address</li>
-  <li>Test connectivity in the Command Prompt using: ipconfig /all; ping (DC-ip); nslookup (domain) </li>
-  <li>After all this, Press <b>Win+R</b>, type sysdm.cpl, and press <b>Enter</b></li>
-  <li>On the <b>Computer Name</b> tab, click <b>Change</b></li>
-  <li>Under <b>Member of</b>, choose <b>Domain</b> and enter the domain name you want to join</li>
-  <li>Click <b>Ok</b>, enter the domain credentials when prompted, and click <b>Ok</b> on the welcome message</li>
-  <li>Restart the PC</li>
-</ul>
-<details>
-    <summery>Configuring a static IP on the Windows 10 machine</summery>
-    <br>
-    <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
-    <details>
-    <summery>After domain joining with a successful message</summery>
-      <br>
-      <img src= "../screenshots/Join-Domain.png" alt = "Screenshot" >
-    </details>
-  </details>
-
+ 
 
 ### 4. Install Splunk and Sysmon  
 <ul>

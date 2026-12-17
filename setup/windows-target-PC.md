@@ -69,6 +69,10 @@ Sofwares Installed:
   <li>Set the Windows 10 adapter's Preferred DNS server to the Domain Controller's IP address</li>
   <li>Test connectivity in the Command Prompt using: ipconfig /all;ping (DC-ip); nslookup (domain) </li>
   <li>After all this, Press <b>Win+R</b>, type sysdm.cpl, and press <b>Enter</b></li>
+  <li>On the <b>Computer Name</b> tab, click <b>Change</b></li>
+  <li>Under <b>Member of</b>, choose <b>Domain</b> and enter the domain name you want to join</li>
+  <li>Click <b>Ok</b>, enter the domain credentials when prompted, and click <b>Ok</b> on the welcome message</li>
+  <li>Restart the PC</li>
 </ul>
 
 

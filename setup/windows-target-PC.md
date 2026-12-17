@@ -115,6 +115,7 @@ Sofwares Installed:
 <ul>
   <li>Open windows poershel as <b>Administrator</b></li>
   <li>Copy and Paste the following code:
+    <br>
     <i>
       Install-Module -Name invoke-atomicredteam,powershell-yaml -Scope CurrentUser
       Import-Module invoke-atomicredteam

@@ -36,7 +36,6 @@ Sofwares Installed:
   <li>Check the current IP address assigned to the server by the DHCP server using the "ipconfig" command </li>
   <li>Now configure the preferred static IP using the networksettings manager, change from dynamic DHCP to static IP configuration settings </li>
   <li>Use the advanced system settings to change the computer name</li>
-  <li>Add the windows 10 machine to the domain</li>
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>
@@ -64,12 +63,12 @@ Sofwares Installed:
   
 </details>
 
-### 3. Install Active Directory
+### 3. Add the windows 10 machine to the domain
 <ul>
-  <li>Open Server Manager, click Manage in the top-right corner, and choose Add Roles and Features</li>
-  <li>Click Next on Before you begin, keep Role-based or feature-based installation selected, and click Next</li>
-  <li>Pick your server from the server pool and click Next</li>
-  <li>Check Active Directory Domain Services under Server Roles, then click Add Features when promoted for the management tools</li>
+  <li>Confirm Windows 10 can reach the domain controller on the same network/subnet</li>
+  <li>Set the Windows 10 adapter's Preferred DNS server to the Domain Controller's IP address</li>
+  <li>Test connectivity in the Command Prompt using: ipconfig /all;ping (DC-ip); nslookup (domain) </li>
+  <li>After all this, Press *Win+R*, type sysdm.cpl, and press *Enter*</li>
 </ul>
 
 

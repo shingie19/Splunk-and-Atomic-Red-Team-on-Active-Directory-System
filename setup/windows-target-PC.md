@@ -19,7 +19,7 @@ Sofwares Installed:
 3. Add the windows 10 machine to the domain
 4. Install Splunk Universal Forwarder and configure Sysmon
 5. Allow remote assistance and access
-6. Install Atomic Red Team and perform the simulation.
+6. Install Atomic Red Team.
 
 
 ## Step by Step of the configurations
@@ -36,6 +36,7 @@ Sofwares Installed:
   <li>Check the current IP address assigned to the server by the DHCP server using the "ipconfig" command </li>
   <li>Now configure the preferred static IP using the networksettings manager, change from dynamic DHCP to static IP configuration settings </li>
   <li>Use the advanced system settings to change the computer name</li>
+  <li>Also using the advanced system settings and enable remote assistance</li>
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>
@@ -60,6 +61,11 @@ Sofwares Installed:
     <br>
     <img src= "../screenshots/AD-DS.png" alt = "Screenshot" >
   </details>
+  <details>
+    <summery>The screenshot for remote access configuration</summery>
+    <br>
+    <img src= "../screenshots/Win10-remote.png" alt = "Screenshot" >
+  </details>
   
 </details>
 
@@ -80,8 +86,8 @@ Sofwares Installed:
     <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
     <details>
     <summery>After domain joining with a successful message</summery>
-    <br>
-    <img src= "../screenshots/Join-Domain.png" alt = "Screenshot" >
+      <br>
+      <img src= "../screenshots/Join-Domain.png" alt = "Screenshot" >
     </details>
   </details>
 
@@ -98,26 +104,18 @@ Sofwares Installed:
   <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
 </ul>
 
-### 5. Create users and groups
-<ul>
-  <b> Creating User Account</b>
-  
-  Before Adding accounts, create folders (OUs) Organizational Units so you can apply Group Policies Cleanly later instead of dumping everything in the default Users container.
-  <li>Open Server Manager, click Tools in the top-right corner, and select Active Directory Users and Computers.</li>
-  <li>Expand your domain in the left pane.</li>
-  <li>Right click your domain name, hover over New, and select Organizational Unit.</li>
-  <li>Name it and click Ok</li>
+<details>
+  <summery>Splunk configuration</summery>
   <br>
-  </br>
-  Now that the Organizational unit is there, now create the User.
-  <li>Right-Click the OU you have created above, hover over New, and click User</li>
-  <li>Fill in the First name, Last name, and User logon name, then click Next</li>
-  <li>Enter the password that meets the complexity rules and choose your password flags</li>
-  <ul>
-    <li>Check User must change password at next logon for real employees</li>
-    <li>Or check Password never expires. </li>
-  </ul>
-  <li>Click Next, then Finish</li>
+  
+  <img src= "../screenshots/setup.png" alt = "Screenshot" >
+  </details>
+
+### 5. Install Atomic Red Team.
+<ul>
+  <li>Open windows poershel as <b>Administrator</b></li>
+  <li>Copy and Paste the following code:
+    Install-Module -Name invoke-atomicredteam,powershell-yamal -Scope CurrentUser </li>
 </ul>
 <details>
   <summery>The screenshots for OU and user creation</summery>
@@ -132,12 +130,6 @@ Sofwares Installed:
   <img src= "../screenshots/createduser-jd.png" alt = "Screenshot" >
   </details>
 
-  <details>
-  <summery>The screenshots of the added PC, the target-PC</summery>
-  <br>
-  
-  <img src= "../screenshots/AD-added-comp.png" alt = "Screenshot" >
-  </details>
 </details>
 
 

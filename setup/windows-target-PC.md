@@ -88,11 +88,14 @@ Sofwares Installed:
 
 ### 4. Install Splunk and Sysmon  
 <ul>
-  <li>Once the role finishes installing, click the notification flag in Server Manager and select Promote this server to a domain controller.</li>
-  <li>Choose Add a new forest (for a brand-new domain) and enter your Root domain name.</li>
-  <li>Pick your Forest and Domain functional levels, enter a strong Directory Services Restore Mode (DSRM) password, and click Next</li>
-  <li>Click Next through the DNS options, NetBIOS name, and database/log/SYSVOL paths(or adjust them if needed.</li>
-  <li>Wait for the Prerequisites Check to pass, then click Install-the server will automatically reboot once finished.</li>
+  <li>Download the Splunk universal forwarder installer package from the official website</li>
+  <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
+  <li>Create admin credentials, then click Next</li>
+  <li>Configure Deployment Server (optional)</li>
+  <li>Configure Receiving Indexer. Enter the Splunk Enterprise server's IP address or hostname and port 9997, then Click Next.</li>
+  <li>Finish. Click Install, wait until finished installing and it will start automatically, and click Finish.</li>
+  <li>Download the Sysmon file and the sysmonconfig.xml file, then install using the command line.</li>
+  <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
 </ul>
 
 ### 5. Create users and groups

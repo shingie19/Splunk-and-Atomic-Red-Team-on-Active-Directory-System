@@ -42,7 +42,9 @@ Sofwares Installed:
     <summery>Check IP configuration of the Ubuntu machine using 'ifconfig'</summery>
     <br>
     <img src= "../screenshots/Ubuntu-Network-Config.png" alt = "Screenshot" >
+  </details>
 </details>
+
   
 ### 3. Install Splunk and Sysmon  
 <ul>

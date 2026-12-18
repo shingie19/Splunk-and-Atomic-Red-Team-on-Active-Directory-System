@@ -44,9 +44,7 @@ Sofwares Installed:
     <img src= "../screenshots/Ubuntu-Network-Config.png" alt = "Screenshot" >
   </details>
   
- 
-
-### 4. Install Splunk and Sysmon  
+### 3. Install Splunk and Sysmon  
 <ul>
   <li>Download the Splunk universal forwarder installer package from the official website</li>
   <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
@@ -63,7 +61,7 @@ Sofwares Installed:
   <br>
   
   <img src= "../screenshots/setup.png" alt = "Screenshot" >
-  </details>
+</details>
 
 ### 5. Install Atomic Red Team.
 <ul>

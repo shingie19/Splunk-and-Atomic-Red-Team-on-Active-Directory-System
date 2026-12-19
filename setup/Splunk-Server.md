@@ -47,16 +47,42 @@ Sofwares Installed:
 
   
 ### 3. Install Splunk and Sysmon  
-<ul>
-  <li>1. Log in to Splunk Free Trials and Downloads on any browser, select Splunk Enterprise > Linux, and click Download Now next to the .deb option.</li>
-  <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
-  <li>Create admin credentials, then click Next</li>
-  <li>Configure Deployment Server (optional)</li>
-  <li>Configure Receiving Indexer. Enter the Splunk Enterprise server's IP address or hostname and port 9997, then Click Next.</li>
-  <li>Finish. Click Install, wait until finished installing and it will start automatically, and click Finish.</li>
-  <li>Download the Sysmon file and the sysmonconfig.xml file, then install using the command line.</li>
-  <li>Visit the Splunk /system/local and create the inputs.conf file and restart the Splunk service </li>
-</ul>
+1. Log in to Splunk Free Trials and Downloads on any browser, select Splunk Enterprise > Linux, and click Download Now next to the .deb option.
+2. Cancel the browser download, copy the Command Line (wget) link provided on the confirmation page, and run it in your Ubuntu terminal:
+bash
+wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"
+Use code with caution.
+
+2. Install the Package
+
+Run dpkg to unpack and install Splunk into the default /opt/splunk directory:
+bash
+sudo dpkg -i splunk-enterprise.deb
+Use code with caution.
+
+3. Start Splunk and Create Admin Credentials
+
+Start Splunk for the first time while accepting the license agreement:
+bash
+sudo /opt/splunk/bin/splunk start --accept-license
+Use code with caution.
+• When prompted, enter your desired administrator username and password.
+
+4. Enable Boot-Start (Recommended)
+
+Configure Splunk to start automatically whenever your Ubuntu server reboots:
+bash
+sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1
+Use code with caution.
+(Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)
+
+5. Configure Firewall & Access Web UI
+
+If Ubuntu's UFW firewall is enabled, allow traffic on the web interface port (8000) and receiving port (9997) if you plan to ingest logs from Universal Forwarders:
+bash
+sudo ufw allow 8000/tcp
+sudo ufw allow 9997/tcp
+Use code with caution.
 
 <details>
   <summery>Splunk configuration</summery>

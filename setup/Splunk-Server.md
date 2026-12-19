@@ -36,12 +36,12 @@ Sofwares Installed:
 <details>
   <summery>These are the screenshots of nano being used on editing network configuration of an interface.</summery>
   <br>
-  <img src= "../screenshots/Ubuntu-network-IP.png" alt = "Screenshot" >
+  <img src= "../screenshots/Ubuntu-Network-IP.png" alt = "Screenshot" >
   
   <details>
     <summery>Check IP configuration of the Ubuntu machine using 'ifconfig'</summery>
     <br>
-    <img src= "../screenshots/Ubuntu-Network-Config.png" alt = "Screenshot" >
+    <img src= "../screenshots/Ubuntu-Network-Conf.png" alt = "Screenshot" >
   </details>
 </details>
 

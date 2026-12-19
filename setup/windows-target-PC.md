@@ -49,12 +49,7 @@ Sofwares Installed:
     <br>
     <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
   </details>
-  
-  <details>
-    <summery>After restart find out if the changes have effected</summery>
-    <br>
-    <img src= "../screenshots/AD-DS.png" alt = "Screenshot" >
-  </details>
+ 
   <details>
     <summery>The screenshot for remote access configuration</summery>
     <br>

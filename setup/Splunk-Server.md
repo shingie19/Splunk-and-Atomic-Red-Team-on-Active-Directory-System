@@ -47,8 +47,8 @@ Sofwares Installed:
 
   
 ### 3. Install Splunk and Sysmon  
-1. Log in to Splunk Free Trials and Downloads on any browser, select Splunk Enterprise > Linux, and click Download Now next to the .deb option.
-2. Cancel the browser download, copy the Command Line (wget) link provided on the confirmation page, and run it in your Ubuntu terminal:
+1. <b>Log in</b> to Splunk Free Trials and <b>Downloads</b> on any browser, select Splunk Enterprise > Linux, and click Download Now next to the .deb option.
+2. <b>Cancel</b> the browser <b>download, copy</b> the Command Line (wget) link provided on the confirmation page, and run it in your Ubuntu terminal:
    <br>
    bash
    <br>

@@ -42,7 +42,7 @@ The goals of this project are to:
 - Collect, monitor, and investigate logs using security monitoring tools.
 - Simulate real-world attack scenarios to better understand attacker techniques and defender responses.
 - Build a portfolio of practical cybersecurity projects that demonstrate hands-on experience and continuous learning.
-This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System Administration, and Cybersecurity Analyst roles.
+- This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System                 Administration, and Cybersecurity Analyst roles.
 
 ## Network Diagram
 

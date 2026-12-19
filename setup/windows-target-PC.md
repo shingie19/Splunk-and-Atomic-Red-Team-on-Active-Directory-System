@@ -77,7 +77,7 @@ Sofwares Installed:
 <details>
     <summery>Configuring a static IP on the Windows 10 machine</summery>
     <br>
-    <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
+    <img src= "../screenshots/Win10-Dom-and-renam.png" alt = "Screenshot" >
     <details>
     <summery>After domain joining with a successful message</summery>
       <br>

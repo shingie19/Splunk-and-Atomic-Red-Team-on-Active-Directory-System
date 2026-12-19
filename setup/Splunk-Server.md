@@ -51,7 +51,9 @@ Sofwares Installed:
 2. Cancel the browser download, copy the Command Line (wget) link provided on the confirmation page, and run it in your Ubuntu terminal:
    <br>
    bash
+   <br>
    <i>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</i>
+   <br>
    Use code with caution.
 
 2. Install the Package

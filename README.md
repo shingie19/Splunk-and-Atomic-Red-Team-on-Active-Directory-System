@@ -1,25 +1,26 @@
 # Active Directory Cybersecurity Homelab
 ## Splunk SIEM Monitoring and Atomic Red Team Attack Simulations 
 
-Project Overview
+## Project Overview
+
 This repository documents the design, deployment, configuration, and security investigation activities of an Active Directory cybersecurity homelab.
 
 The lab is designed to simulate an enterprise network environment where security events can be generated, collected, monitored, and investigated.
 
 The project focuses on integrating Windows Active Directory, Splunk SIEM, Sysmon, and Atomic Red Team to develop practical cybersecurity skills.
 
-Key Focus Areas
-Active Directory administration and security
-Windows endpoint monitoring
-Security Information and Event Management (SIEM)
-Windows Event Log analysis
-Sysmon telemetry collection
-MITRE ATT&CK framework
-Atomic Red Team attack simulations
-Threat detection and investigation
-Incident response
-Security documentation and reporting
-Project Purpose
+### Key Focus Areas
+  - Active Directory administration and security
+  - Windows endpoint monitoring
+  - Security Information and Event Management (SIEM)
+  - Windows Event Log analysis
+  - Sysmon telemetry collection
+  - MITRE ATT&CK framework
+  - Atomic Red Team attack simulations
+  - Threat detection and investigation
+  - Incident response
+  - Security documentation and reporting
+### Project Purpose
 The purpose of this homelab is to develop hands-on experience in identifying, investigating, and understanding security events within a controlled enterprise-style environment.
 
 The project also serves as a technical portfolio demonstrating practical cybersecurity skills relevant to SOC Analyst, Blue Team, and Cybersecurity Analyst roles.

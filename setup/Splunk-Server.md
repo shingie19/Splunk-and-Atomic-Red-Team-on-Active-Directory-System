@@ -74,7 +74,7 @@ Sofwares Installed:
    <br>
    bash
    <br>
-   sudo /opt/splunk/bin/splunk start --accept-license
+   <i>sudo /opt/splunk/bin/splunk start --accept-license</i>
    <br>
    
    Use code with caution.
@@ -87,11 +87,11 @@ Sofwares Installed:
    <br>
    bash
    <br>
-   sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1
+   <i>sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1</i>
    <br>
    
    Use code with caution.
-   (Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)
+   <i>(Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)</i>
 
 6. Configure Firewall & Access Web UI
 
@@ -99,8 +99,10 @@ Sofwares Installed:
    <br>
    bash
    <br>
-   sudo ufw allow 8000/tcp
+   <i>sudo ufw allow 8000/tcp
+   <br>
    sudo ufw allow 9997/tcp
+   </i>
    <br>
 
    Use code with caution.

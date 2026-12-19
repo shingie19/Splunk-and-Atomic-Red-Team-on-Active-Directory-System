@@ -40,20 +40,14 @@ Sofwares Installed:
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>
-  <summery>These are the screenshots of configuration of IP and renaming</summery>
+  <summery>These are the screenshots of configure and renaming</summery>
   <br>
-  <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
+  <img src= "../screenshots/Win10-Dom-and-renam.png" alt = "Screenshot" >
   
   <details>
     <summery>Editing the IP address </summery>
     <br>
-    <img src= "../screenshots/AD-Network-Config-Edit.png" alt = "Screenshot" >
-  </details>
-  
-  <details>
-    <summery>Editing the Server Name</summery>
-    <br>
-    <img src= "../screenshots/rename.png" alt = "Screenshot" >
+    <img src= "../screenshots/Setting-Static-IP.png" alt = "Screenshot" >
   </details>
   
   <details>

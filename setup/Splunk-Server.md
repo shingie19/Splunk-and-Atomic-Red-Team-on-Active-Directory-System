@@ -107,43 +107,15 @@ Sofwares Installed:
 
    Use code with caution.
 
-<details>
-  <summery>Splunk configuration</summery>
-  <br>
-  
-  <img src= "../screenshots/setup.png" alt = "Screenshot" >
-</details>
-
-### 5. Install Atomic Red Team.
-<ul>
-  <li>Open windows poershel as <b>Administrator</b></li>
-  <li>Copy and Paste the following code:
-    <br>
-    <i>
-      Install-Module -Name invoke-atomicredteam,powershell-yaml -Scope CurrentUser
-      <br>
-      Import-Module invoke-atomicredteam
-      <br>
-      Set-Location $HOME
-      <br>
-      Invoke-WebRequest -Uri "https://github.com/redcanaryco/atomic-red-team/archive/refs/heads/master.zip" -OutFile "atomic-red-team.zip"
-      <br>
-      Expand-Archive -Path "atomic-red-team.zip" -DestinationPath "$HOME" -Force
-      <br>
-      $PSDefaultParameterValues["Invoke-AtomicTest:PathToAtomicsFolder"] = "$HOME\atomic-red-team-master\atomics" 
-    </i>
-  </li>
-  <li>When prompted to install or trust PSGallery, enter <b>Y</b></li>
-</ul>
-<details>
-  <summery>The screenshot shows part of the installation of Atomic Red Team on Windows 10</summery>
-  <br>
-  <img src= "../screenshots/ART.png" alt = "Screenshot" >
-</details>
-
 ## Lessons Learned
 <ul>
-  <li>For a successful installation of the Atomic Red Team, I had to disable the Windows defender </li>
+  <li>Static addressing prevents moving targets: If forwarders or syslog sources point to the server, DHCP drift breaks ingestion—locking down a static IP (and checking for conflicting network configs) keeps endpoints       connected.</li>
+  <li>RAM and disk sizing matter early: Splunk’s indexing and web UI can quickly expose tight VM allocations, so sizing storage for /opt/splunk and planning headroom for memory pressure pays off before you start ingesting   logs.</li>
+  <li>Headless/server installs save overhead: A minimal Ubuntu Server setup (with SSH enabled) avoids GUI bloat and keeps resources focused on indexing and search.</li>
+  <li>Non-root and boot-start habits: Running/managing services cleanly and enabling boot-start (splunk enable boot-start) avoids surprises after reboots or permission mismatches.</li>
+  <li>Verify before moving on: Checking package state, splunk status/process lists, and index=_internal confirms the daemon is actually healthy rather than just "installed".</li>
+  <li>Firewall rules are part of the install: Opening management/UI access (commonly 8000) and any listener ports you choose—and verifying ufw state—prevents "why won't the page load?" detours.</li>
+  <li>Receiving is explicit, not automatic: Forwarders won't populate indexes until the server has a receiving port enabled (commonly 9997) and matching inputs/indexes are in place.</li>
 </ul>
 
 

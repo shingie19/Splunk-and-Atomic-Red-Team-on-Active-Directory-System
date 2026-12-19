@@ -1,18 +1,28 @@
-# Cybersecurity Active-Directory Homelab
+# Active Directory Cybersecurity Homelab
+## Splunk SIEM Monitoring and Atomic Red Team Attack Simulations 
 
-## Overview
+Project Overview
+This repository documents the design, deployment, configuration, and security investigation activities of an Active Directory cybersecurity homelab.
 
-This repository documents the design, implementation, and security testing of my cybersecurity homelab.
+The lab is designed to simulate an enterprise network environment where security events can be generated, collected, monitored, and investigated.
 
-The goal of this lab is to develop hands-on experience with:
+The project focuses on integrating Windows Active Directory, Splunk SIEM, Sysmon, and Atomic Red Team to develop practical cybersecurity skills.
 
-- Active Directory
-- Network Security
-- Vulnerability Assessment
-- Threat Detection
-- Log Analysis
-- Incident Response
+Key Focus Areas
+Active Directory administration and security
+Windows endpoint monitoring
+Security Information and Event Management (SIEM)
+Windows Event Log analysis
+Sysmon telemetry collection
+MITRE ATT&CK framework
+Atomic Red Team attack simulations
+Threat detection and investigation
+Incident response
+Security documentation and reporting
+Project Purpose
+The purpose of this homelab is to develop hands-on experience in identifying, investigating, and understanding security events within a controlled enterprise-style environment.
 
+The project also serves as a technical portfolio demonstrating practical cybersecurity skills relevant to SOC Analyst, Blue Team, and Cybersecurity Analyst roles.
 ## Lab Environment
 
 ### Virtualization
@@ -89,13 +99,13 @@ Through building and maintaining this homelab, I gained valuable hands-on experi
 - Designing and configuring virtualized cybersecurity environments.
 - Understanding Active Directory Structure, Users, Groups, and authentication process.
 - Performing network reconnaissance using tools like Nmap.
-- Monitoring and analyzing Windows event logs.
+- Monitoring and analyzing Windows Event Logs.
 - Collecting, monitoring, and investigating Windows Event Logs and Sysmon telemetry.
 - Investigating security events and identifying suspicious activity.
 - Identifying failed, successful authentication attempts, and suspicious PowerShell activities.
 - Understanding of log management and centralized monitoring in enterprise security.
 
-This project reinforced the importance of visibility, logging, and contineous monitoring in securing enterprise environments.
+This project reinforced the importance of visibility, logging, and continuous monitoring in securing enterprise environments.
 
 ## Skills Demonstrated
 

@@ -40,7 +40,7 @@ Roles Installed:
 <details>
   <summery>These are the screenshots of configuration of IP and renaming</summery>
   <br>
-  <img src= "../screenshots/Screenshot2.png" alt = "Screenshot" >
+  <img src= "../screenshots/Screenshot 2.png" alt = "Screenshot" >
   
   <details>
     <summery>Editing the IP address </summery>

@@ -51,7 +51,7 @@ Roles Installed:
   <details>
     <summery>Editing the Server Name</summery>
     <br>
-    <img src= "../screenshots/rename.png" alt = "Screenshot" >
+    <img src= "../screenshots/Rename.png" alt = "Screenshot" >
   </details>
   
   <details>

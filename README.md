@@ -20,27 +20,46 @@ The project focuses on integrating Windows Active Directory, Splunk SIEM, Sysmon
   - Threat detection and investigation
   - Incident response
   - Security documentation and reporting
+    
 ### Project Purpose
 The purpose of this homelab is to develop hands-on experience in identifying, investigating, and understanding security events within a controlled enterprise-style environment.
 
 The project also serves as a technical portfolio demonstrating practical cybersecurity skills relevant to SOC Analyst, Blue Team, and Cybersecurity Analyst roles.
+
 ## Lab Environment
 
-### Virtualization
-- VirtualBox
-  
+### Virtualization Platform
+
+- Oracle VirtualBox
+
 ### Operating Systems
 
-- Windows Server 2025
-- Windows 10
-- Kali Linux
-- Ubuntu
-  
-### Security Tools
+| Operating System | Lab Function |
+|------------------|--------------|
+| Windows Server 2025 | Active Directory Domain Controller |
+| Windows 10 | Domain-joined workstation |
+| Kali Linux | Security testing environment |
+| Ubuntu | Linux lab environment |
 
-- Nmap
-- Sysmon
-- Splunk
+### Security Technologies
+
+| Technology | Purpose |
+|------------|---------|
+| Active Directory | Domain authentication and administration |
+| Splunk | Security event collection and analysis |
+| Sysmon | Windows endpoint telemetry |
+| Atomic Red Team | MITRE ATT&CK technique simulations |
+| Nmap | Network discovery and service enumeration |
+| Windows Event Viewer | Windows event investigation |
+
+### Lab Configuration
+
+- Virtualization: VirtualBox
+- Network configuration: [Add actual network type]
+- Active Directory domain: [Add lab domain]
+- Domain Controller hostname: [Add hostname]
+- Splunk server: [Add hostname and operating system]
+- Log collection method: [Specify your actual configuration]
 
 ## Project Goals
 The primary objective of this project is to build and maintain a realistic cybersecurity homelab that simulates enterprise environments and supports hands-on learning in security operations, system administration, and threat detection.

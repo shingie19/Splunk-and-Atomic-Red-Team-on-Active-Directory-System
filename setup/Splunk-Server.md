@@ -1,4 +1,4 @@
-#Splunk Server on Ubuntu
+# Splunk Server on Ubuntu
 
 ## Machine Details
 

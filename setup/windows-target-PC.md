@@ -40,7 +40,7 @@ Sofwares Installed:
   <li>Restart the server to effect the changes</li>
 </ul>
 <details>
-  <summery>These are the screenshots of configure and renaming</summery>
+  <summery>Windows 10 machine renaming</summery>
   <br>
   <img src= "../screenshots/Win10-Dom-and-renam.png" alt = "Screenshot" >
   
@@ -70,7 +70,7 @@ Sofwares Installed:
   <li>Restart the PC</li>
 </ul>
 <details>
-    <summery>Configuring a static IP on the Windows 10 machine</summery>
+    <summery>Joining Windows 10 to the domain</summery>
     <br>
     <img src= "../screenshots/Win10-Dom-and-renam.png" alt = "Screenshot" >
     <details>

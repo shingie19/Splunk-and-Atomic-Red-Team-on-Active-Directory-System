@@ -52,7 +52,7 @@ Sofwares Installed:
    <br>
    bash
    <br>
-   <i>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</i>
+   <i><b>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</b></i>
    <br>
    
    Use code with caution.

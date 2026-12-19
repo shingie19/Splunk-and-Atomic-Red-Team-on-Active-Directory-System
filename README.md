@@ -75,10 +75,10 @@ The goals of this project are to:
   <img src="screenshots/EventCodes.png" alt="Screenshot">
 </details>
 
-### SIEM Dashboard
+### Splunk Dashboard
 
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>This is the splunk dashboard</summery>
   <img src="screenshots/Splunk-Dashboard.png" alt="Screenshot">
 </details>
 
@@ -99,12 +99,12 @@ This project reinforced the importance of visibility, logging, and contineous mo
 
 ## Skills Demonstrated
 
-- Active Directory Administration
-- Windows Security
-- SIEM Engineering
+- Active Directory Administration.
+- Windows Security.
+- Splunk configuration and how to use it.
 - Log Analysis (ie using event IDs to trackdown activities on hosts.
-- Network setting up Security on virtual platforms
-- Vulnerability Assessment
+- Network setting up Security on virtual platforms.
+- Vulnerability Assessment.
 
 ## Future Plans
 

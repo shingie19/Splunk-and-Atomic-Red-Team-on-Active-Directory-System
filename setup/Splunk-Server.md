@@ -52,12 +52,12 @@ Sofwares Installed:
    <br>
    bash
    <br>
-   <i><b>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</b></i>
+   <i>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</i>
    <br>
    
    Use code with caution.
 
-2. Install the Package
+2. <b>Install the Package</b>
 
    Run dpkg to unpack and install Splunk into the default /opt/splunk directory:
    <br>
@@ -68,7 +68,7 @@ Sofwares Installed:
 
    Use code with caution.
 
-4. Start Splunk and Create Admin Credentials
+4. <b>Start Splunk and Create Admin Credentials</b>
 
    Start Splunk for the first time while accepting the license agreement:
    <br>
@@ -81,7 +81,7 @@ Sofwares Installed:
    <br>
    • When prompted, enter your desired administrator username and password.
 
-4. Enable Boot-Start (Recommended)
+4. <b>Enable Boot-Start (Recommended)</b>
 
    Configure Splunk to start automatically whenever your Ubuntu server reboots:
    <br>
@@ -93,7 +93,7 @@ Sofwares Installed:
    Use code with caution.
    <i>(Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)</i>
 
-6. Configure Firewall & Access Web UI
+6. <b>Configure Firewall & Access Web UI</b>
 
    If Ubuntu's UFW firewall is enabled, allow traffic on the web interface port (8000) and receiving port (9997) if you plan to ingest logs from Universal Forwarders:
    <br>

@@ -48,7 +48,7 @@ Sofwares Installed:
   
 ### 3. Install Splunk and Sysmon  
 <ul>
-  <li>Download the Splunk universal forwarder installer package from the official website</li>
+  <li>1. Log in to Splunk Free Trials and Downloads on any browser, select Splunk Enterprise > Linux, and click Download Now next to the .deb option.</li>
   <li>Double click and install it, check the box to accept the License Agreement, and select On-premises Splunk Enterprise instance, then click Next</li>
   <li>Create admin credentials, then click Next</li>
   <li>Configure Deployment Server (optional)</li>

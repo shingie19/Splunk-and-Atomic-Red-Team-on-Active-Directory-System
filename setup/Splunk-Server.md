@@ -64,7 +64,7 @@ Sofwares Installed:
    bash
    <br>
    <i>sudo dpkg -i splunk-enterprise.deb<i>
-   <b>
+   <br>
 
    Use code with caution.
 

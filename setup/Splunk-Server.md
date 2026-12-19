@@ -54,38 +54,56 @@ Sofwares Installed:
    <br>
    <i>wget -O splunk-enterprise.deb "PASTE_YOUR_COPIED_SPLUNK_WGET_URL_HERE"</i>
    <br>
+   
    Use code with caution.
 
 2. Install the Package
 
-Run dpkg to unpack and install Splunk into the default /opt/splunk directory:
-bash
-sudo dpkg -i splunk-enterprise.deb
-Use code with caution.
+   Run dpkg to unpack and install Splunk into the default /opt/splunk directory:
+   <br>
+   bash
+   <br>
+   <i>sudo dpkg -i splunk-enterprise.deb<i>
+   <b>
 
-3. Start Splunk and Create Admin Credentials
+   Use code with caution.
 
-Start Splunk for the first time while accepting the license agreement:
-bash
-sudo /opt/splunk/bin/splunk start --accept-license
-Use code with caution.
-• When prompted, enter your desired administrator username and password.
+4. Start Splunk and Create Admin Credentials
+
+   Start Splunk for the first time while accepting the license agreement:
+   <br>
+   bash
+   <br>
+   sudo /opt/splunk/bin/splunk start --accept-license
+   <br>
+   
+   Use code with caution.
+   <br>
+   • When prompted, enter your desired administrator username and password.
 
 4. Enable Boot-Start (Recommended)
 
-Configure Splunk to start automatically whenever your Ubuntu server reboots:
-bash
-sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1
-Use code with caution.
-(Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)
+   Configure Splunk to start automatically whenever your Ubuntu server reboots:
+   <br>
+   bash
+   <br>
+   sudo /opt/splunk/bin/splunk enable boot-start -systemd-managed 1
+   <br>
+   
+   Use code with caution.
+   (Note: If you run Splunk as a dedicated non-root splunk user, append -user splunk to the command above and ensure sudo chown -R splunk:splunk /opt/splunk is set first.)
 
-5. Configure Firewall & Access Web UI
+6. Configure Firewall & Access Web UI
 
-If Ubuntu's UFW firewall is enabled, allow traffic on the web interface port (8000) and receiving port (9997) if you plan to ingest logs from Universal Forwarders:
-bash
-sudo ufw allow 8000/tcp
-sudo ufw allow 9997/tcp
-Use code with caution.
+   If Ubuntu's UFW firewall is enabled, allow traffic on the web interface port (8000) and receiving port (9997) if you plan to ingest logs from Universal Forwarders:
+   <br>
+   bash
+   <br>
+   sudo ufw allow 8000/tcp
+   sudo ufw allow 9997/tcp
+   <br>
+
+   Use code with caution.
 
 <details>
   <summery>Splunk configuration</summery>

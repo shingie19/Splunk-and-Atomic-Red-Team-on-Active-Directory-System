@@ -47,7 +47,7 @@ The goals of this project are to:
 ## Network Diagram
 
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>This is the diagram showing the whole network overview</summery>
   <img src="screenshots/Network-diagram.png" alt="Screenshot">
 </details>
 
@@ -56,7 +56,7 @@ The goals of this project are to:
 ### Active Directory Domain Controller
 
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>This is the general information of the DC</summery>
   <img src="screenshots/AD-DS.png" alt="Screenshot">
 </details>
 
@@ -64,14 +64,14 @@ The goals of this project are to:
 ### Kali Linux Attack Machine
 
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>The network information of the attacking machine (kali machine)</summery>
   <img src="screenshots/Kali-Network-config.png" alt="Screenshot">
 </details>
 
 ### Windows Events Logs
 
 <details>
-  <summery>Click to view screenshot</summery>
+  <summery>These are some of the events logged in splunk</summery>
   <img src="screenshots/EventCodes.png" alt="Screenshot">
 </details>
 

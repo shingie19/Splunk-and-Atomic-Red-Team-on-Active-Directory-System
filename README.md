@@ -68,13 +68,6 @@ The goals of this project are to:
   <img src="screenshots/Kali-Network-config.png" alt="Screenshot">
 </details>
 
-### Nmap Network Discovery
-
-<details>
-  <summery>Click to view screenshot</summery>
-  <img src="screenshots/nmap-scan.png" alt="Screenshot">
-</details>
-
 ### Windows Events Logs
 
 <details>

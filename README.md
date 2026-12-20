@@ -74,12 +74,20 @@ The goals of this project are to:
 - Build a portfolio of practical cybersecurity projects that demonstrate hands-on experience and continuous learning.
 - This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System                 Administration, and Cybersecurity Analyst roles.
 
-## Network Diagram
+## Network Architecture
+
+The following diagram illustrates the virtual network architecture used in this cybersecurity homelab.
 
 <details>
   <summery>This is the diagram showing the whole network overview</summery>
   <img src="screenshots/Network-diagram.png" alt="Screenshot">
 </details>
+
+### Architecture Overview
+
+The lab consist of virtual amchines configured to support Active Directory administration, security monitoring, and controlled attack simulations.
+
+The environment provides opportunities to investigate Windows security events and analyze endpoint telemetry using Splunk and Sysmon.
 
 ## Screenshots
 

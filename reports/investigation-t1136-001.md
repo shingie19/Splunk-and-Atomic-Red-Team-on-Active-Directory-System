@@ -53,5 +53,6 @@ Example search:
 ```spl
 index=* EventCode=4720
 
-```sp1
+Search 
+
 NewLocalUser

@@ -18,7 +18,7 @@ and how they can be investigated using Splunk.
 
 ## 2. Lab Environment
 
-- Operating System: [Specify tested Windows machine]
+- Operating System: Windows 10 machine
 - SIEM: Splunk
 - Monitoring: Windows Security Event Logs
 - Testing Framework: Atomic Red Team

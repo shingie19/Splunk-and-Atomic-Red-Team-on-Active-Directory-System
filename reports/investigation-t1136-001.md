@@ -44,9 +44,14 @@ that a user account was created.
 The investigation examines whether this event
 was generated and collected during testing.
 
+Also search for the account name which is NewLocalUser.
+
 ## 5. Splunk Investigation
 
 Example search:
 
 ```spl
 index=* EventCode=4720
+
+```sp1
+NewLocalUser

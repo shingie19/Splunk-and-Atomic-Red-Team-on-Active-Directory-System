@@ -98,7 +98,7 @@ The goals of this project are to:
   <img src="screenshots/Kali-Network-config.png" alt="Screenshot">
 </details>
 
-### Windows Events Logs
+### Windows Event Logs
 
 <details>
   <summery>These are some of the events logged in splunk</summery>
@@ -114,7 +114,7 @@ The goals of this project are to:
 
 ## Lessons Learned
 
-Through building and maintaining this homelab, I gained valuable hands-on experience in:
+Through building and maintaining this homelab,  I gained valuable hands-on experience in:
 
 - Designing and configuring virtualized cybersecurity environments.
 - Understanding Active Directory Structure, Users, Groups, and authentication process.

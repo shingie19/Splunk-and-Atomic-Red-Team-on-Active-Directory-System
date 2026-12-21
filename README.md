@@ -1,6 +1,18 @@
 # Active Directory Cybersecurity Homelab
 ## Splunk SIEM Monitoring and Atomic Red Team Attack Simulations 
 
+##Table of Contents
+
+1. #project-overview
+2. #lab-environment
+3. #project-goals
+4. #network-architecture
+5. #security-investigations
+6. #screenshots
+7. #lessons-learned
+8. #skills-demonstrated
+9. #future-plans
+
 ## Project Overview
 
 This repository documents the design, deployment, configuration, and security investigation activities of an Active Directory cybersecurity homelab.
@@ -74,6 +86,35 @@ The goals of this project are to:
 - Build a portfolio of practical cybersecurity projects that demonstrate hands-on experience and continuous learning.
 - This homelab serves as a personal learning platform for exploring both offensive and defensive cybersecurity concepts while developing skills relevant to Security Operations Center (SOC), Blue Team, System                 Administration, and Cybersecurity Analyst roles.
 
+## Security Investigations
+
+This section documents security investigations
+conducted within the cybersecurity homelab.
+
+The investigations focus on understanding
+MITRE ATT&CK techniques, analyzing Windows
+security events, and developing practical
+threat detection skills.
+
+| MITRE ATT&CK ID | Technique | Investigation |
+|----------------|-----------|---------------|
+| T1136.001 | Create Account: Local Account | reports/investigation-t1136-001.md |
+| T1134.001 | Access Token Manipulation: Token Impersonation/Theft | reports/investigation-t1134-001.md |
+
+### Investigation Methodology
+
+Each investigation follows a structured process:
+
+1. Define the security investigation objective.
+2. Prepare the controlled lab environment.
+3. Execute the authorized security test.
+4. Collect relevant Windows security events.
+5. Investigate the generated telemetry using Splunk.
+6. Document findings and supporting evidence.
+7. Identify detection opportunities.
+8. Recommend appropriate security controls.
+9. Record lessons learned.
+
 ## Network Architecture
 
 The following diagram illustrates the virtual network architecture used in this cybersecurity homelab.
@@ -122,16 +163,47 @@ The environment provides opportunities to investigate Windows security events an
 
 ## Lessons Learned
 
-Through building and maintaining this homelab,  I gained valuable hands-on experience in:
+Building and maintaining this cybersecurity homelab
+has strengthened my understanding of enterprise
+security operations and defensive security practices.
 
-- Designing and configuring virtualized cybersecurity environments.
-- Understanding Active Directory Structure, Users, Groups, and authentication process.
-- Performing network reconnaissance using tools like Nmap.
-- Monitoring and analyzing Windows Event Logs.
-- Collecting, monitoring, and investigating Windows Event Logs and Sysmon telemetry.
-- Investigating security events and identifying suspicious activity.
-- Identifying failed, successful authentication attempts, and suspicious PowerShell activities.
-- Understanding of log management and centralized monitoring in enterprise security.
+### Active Directory and System Administration
+
+- Understanding Active Directory domain architecture.
+- Managing Windows authentication and user accounts.
+- Configuring virtual machines for security testing.
+- Understanding Windows system administration.
+  
+### Security Monitoring and Log Analysis
+
+- Investigating Windows Security Event Logs.
+- Understanding the importance of Sysmon telemetry.
+- Using Splunk to investigate security events.
+- Identifying authentication and account-related activity.
+- Understanding centralized security monitoring.
+  
+### Threat Detection and Investigation
+
+- Understanding MITRE ATT&CK techniques.
+- Learning how security events relate to attacker behavior.
+- Investigating potentially suspicious system activity.
+- Understanding the importance of correlating multiple events.
+- Recognizing the limitations of individual event IDs.
+  
+### Professional Development
+
+- Improving technical documentation.
+- Developing structured investigation procedures.
+- Strengthening analytical and troubleshooting skills.
+- Understanding the importance of evidence-based reporting.
+  
+### Key Takeaway
+
+Effective cybersecurity monitoring requires more than
+collecting logs. Security analysts must understand
+the environment, investigate event context, correlate
+available evidence, and distinguish normal system
+activity from potentially malicious behavior.
 
 This project reinforced the importance of visibility, logging, and continuous monitoring in securing enterprise environments.
 

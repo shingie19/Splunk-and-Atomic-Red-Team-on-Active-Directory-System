@@ -146,6 +146,24 @@ These findings provide insight into the visibility
 of account creation activity within the homelab
 and highlight opportunities for improving security monitoring.
 
+## 7. Evidence
+
+[insert actual investigation screenshots]
+
+## 8. Detection Recommendations
+
+<ul>
+  <li>Monitor unexpected local account creation.</li>
+  <li>Investigate account creation outside approved procedures.</li>
+  <li>Correlate account creation with other suspicious activity.</li>
+  <li>Review account privileges and athorization.</li>
+</ul>
+
+## 9. Lessons Learned 
+[explain what you observed and learned.]
+
+## 10. Investigation Conclusion
+
 
 
 

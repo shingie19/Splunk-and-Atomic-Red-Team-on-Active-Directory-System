@@ -68,19 +68,83 @@ Splunk was used to investigate whether the relevant security events were success
 
 | Field | Observation |
 |-------|-------------|
-| Investigation Date | [Enter date] |
-| Hostname | [Enter Windows hostname] |
-| Operating System | [Windows 10 / Windows Server 2025] |
+| Investigation Date | 10/12/26 |
+| Hostname | Target-PC |
+| Operating System | Windows 10  |
 | MITRE ATT&CK Technique | T1136.001 |
 | Test Framework | Atomic Red Team |
-| Event Timestamp | [Enter exact timestamp and timezone] |
-| Security Event ID | [Enter observed event ID] |
-| Account Created | [Enter test account name] |
-| Account Responsible | [Enter account that performed the action] |
-| Splunk Log Collection | [Confirmed / Not confirmed] |
+| Event Timestamp | 12:33 (UTC+02:00) |
+| Security Event ID | 4720 |
+| Account Created | NewLocalUser |
+| Account Responsible | Kali |
+| Splunk Log Collection | Confirmed |
 | Investigation Outcome | [Enter actual findings] |
 
+### 6.3 Windows Security Event Analysis
 
+The following security events were investigated:
+
+- Event ID 4720: Indicates that a user account was created.
+- Event ID 4624: Indicates a successful logon.
+- Event ID 4672: Indicates that special privileges were assigned to a new logon.
+  
+### Observations
+
+- Event ID 4720: Observed
+- Event ID 4624: Observed
+- Event ID 4672: Observed
+  
+### Analysis
+
+[Explain which events occurred, their timestamps,
+and how they relate to the account creation test.]
+
+### 6.4 Splunk Investigation Results
+
+#### Search Query
+
+```spl
+index=* EventCode=4720
+```
+
+#### Findings
+
+- Search time range: [Enter time range]
+- Events returned: [Enter number]
+- Source hostname: [Enter hostname]
+- Account identified: [Enter account]
+- Log collection status: Confirmed 
+  
+#### Analysis
+
+[Explain what appeared in Splunk and whether
+the results matched the Windows Event Viewer findings.]
+
+### 6.5 Supporting Evidence
+
+#### Evidence 1: Windows Event Viewer 
+
+![Windows Event Viewer showing account creation](../screenshots/event-4720.png)
+
+#### Evidence 2: Splunk Investigation
+
+![Splunk search results](.../screenshots/splunk-4720.png)
+
+### 6.6 Findings Conclusion
+
+The investigation examined Windows account creation
+activity associated with MITRE ATT&CK T1136.001.
+
+The investigation findings were:
+
+- Account creation activity: Confirmed 
+- Windows Security Event 4720: Observed
+- Splunk event collection: Confirmed 
+- Security monitoring gaps: [Describe any identified gaps]
+  
+These findings provide insight into the visibility
+of account creation activity within the homelab
+and highlight opportunities for improving security monitoring.
 
 
 

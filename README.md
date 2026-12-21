@@ -3,15 +3,15 @@
 
 ## Table of Contents
 
-1. # project-overview
-2. # lab-environment
-3. # project-goals
-4. # network-architecture
-5. # security-investigations
-6. # screenshots
-7. # lessons-learned
-8. # skills-demonstrated
-9. # future-plans
+1. #project-overview
+2. #lab-environment
+3. #project-goals
+4. #network-architecture
+5. #security-investigations
+6. #screenshots
+7. #lessons-learned
+8. #skills-demonstrated
+9. #future-plans
 
 ## Project Overview
 

@@ -1,7 +1,7 @@
 # Active Directory Cybersecurity Homelab
 ## Splunk SIEM Monitoring and Atomic Red Team Attack Simulations 
 
-##Table of Contents
+## Table of Contents
 
 1. #project-overview
 2. #lab-environment

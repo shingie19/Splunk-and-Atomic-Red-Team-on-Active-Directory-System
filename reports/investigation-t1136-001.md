@@ -53,6 +53,37 @@ Example search:
 ```spl
 index=* EventCode=4720
 
-Search 
+```
+## 6. Investigation Findings
 
-NewLocalUser
+### 6.1 Investigation Summary
+
+This investigation focused on identifying local account creation activity associated with MITRE ATT&CK technique T1136.001.
+
+Windows Security Event Logs were examined to determine whether account creation activity was recorded.
+
+Splunk was used to investigate whether the relevant security events were successfully collected and indexed.
+
+### 6.2 Investigation Details
+
+| Field | Observation |
+|-------|-------------|
+| Investigation Date | [Enter date] |
+| Hostname | [Enter Windows hostname] |
+| Operating System | [Windows 10 / Windows Server 2025] |
+| MITRE ATT&CK Technique | T1136.001 |
+| Test Framework | Atomic Red Team |
+| Event Timestamp | [Enter exact timestamp and timezone] |
+| Security Event ID | [Enter observed event ID] |
+| Account Created | [Enter test account name] |
+| Account Responsible | [Enter account that performed the action] |
+| Splunk Log Collection | [Confirmed / Not confirmed] |
+| Investigation Outcome | [Enter actual findings] |
+
+
+
+
+
+
+
+

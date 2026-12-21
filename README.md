@@ -1,6 +1,6 @@
 # Active Directory Cybersecurity Homelab
 ## Splunk SIEM Monitoring and Atomic Red Team Attack Simulations 
-
+```markdown
 ## Table of Contents
 
 1. #project-overview
@@ -12,7 +12,7 @@
 7. #lessons-learned
 8. #skills-demonstrated
 9. #future-plans
-
+```
 ## Project Overview
 
 This repository documents the design, deployment, configuration, and security investigation activities of an Active Directory cybersecurity homelab.

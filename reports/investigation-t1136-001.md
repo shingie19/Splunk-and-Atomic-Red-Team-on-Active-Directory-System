@@ -28,7 +28,8 @@ and how they can be investigated using Splunk.
 Document the Atomic Red Team test executed.
 
 Include:
-
+| feild | Details|
+|---|---|
 - Test name
 - Test identifier
 - Execution date
@@ -76,7 +77,7 @@ Splunk was used to investigate whether the relevant security events were success
 | Event Timestamp | 12:33 (UTC+02:00) |
 | Security Event ID | 4720 |
 | Account Created | NewLocalUser |
-| Account Responsible | Kali |
+| Account Responsible | Administrator |
 | Splunk Log Collection | Confirmed |
 | Investigation Outcome | [Enter actual findings] |
 
@@ -120,17 +121,7 @@ index=* EventCode=4720
 [Explain what appeared in Splunk and whether
 the results matched the Windows Event Viewer findings.]
 
-### 6.5 Supporting Evidence
-
-#### Evidence 1: Windows Event Viewer 
-
-![Windows Event Viewer showing account creation](../screenshots/event-4720.png)
-
-#### Evidence 2: Splunk Investigation
-
-![Splunk search results](.../screenshots/splunk-4720.png)
-
-### 6.6 Findings Conclusion
+### 6.5 Findings Conclusion
 
 The investigation examined Windows account creation
 activity associated with MITRE ATT&CK T1136.001.
@@ -148,7 +139,13 @@ and highlight opportunities for improving security monitoring.
 
 ## 7. Evidence
 
-[insert actual investigation screenshots]
+#### Evidence 1: Windows Event Viewer 
+
+![Windows Event Viewer showing account creation](../screenshots/event-4720.png)
+
+#### Evidence 2: Splunk Investigation
+
+![Splunk search results](.../screenshots/splunk-4720.png)
 
 ## 8. Detection Recommendations
 

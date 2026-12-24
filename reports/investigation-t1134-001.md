@@ -7,7 +7,7 @@
 - Tactic: Defense Evasion and Privilege Escalation
 - Framework: MITRE ATT&CK
 
-## Investigation Objective
+## 1. Investigation Objective
 
 Investigate access token manipulation
 techniques within a controlled Windows environment.
@@ -16,18 +16,18 @@ The objective is to understand how access
 token impersonation may affect security
 and what telemetry is available for investigation.
 
-## Lab Environment
+## 2. Lab Environment
 
 - Windows: [Specify tested machine]
 - SIEM: Splunk
 - Endpoint Monitoring: [Specify configured tools]
 - Testing Framework: Atomic Red Team
 
-## Test Execution
+## 3. Test Execution
 
 [Document the actual Atomic Red Team test.]
 
-## Security Events Investigated
+## 4. Expected Security Events
 
 Potentially relevant Windows security events include:
 
@@ -37,23 +37,25 @@ Potentially relevant Windows security events include:
 These events provide supporting context but
 do not independently prove token impersonation.
 
-## Splunk Investigation
+## 5. Splunk Investigation
 
 [Add actual search queries.]
 
-## Findings
+## 6. Investigation Findings
 
 [Document actual observations.]
 
-## Evidence
+## 7. Evidence
 
 [Insert screenshots.]
 
-## Lessons Learned
+## 8. Detection Recommendations
+
+## 9. Lessons Learned
 
 [Document lessons from the investigation.]
 
-## Conclusion
+## 10. Investigation Conclusion
 
 [Summarize the investigation outcome.]
 ```

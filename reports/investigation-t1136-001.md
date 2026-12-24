@@ -117,7 +117,7 @@ Splunk was used to investigate whether the relevant security events were success
 | Account Created | NewLocalUser |
 | Account Responsible | Administrator |
 | Splunk Log Collection | Confirmed |
-| Investigation Outcome | [Enter actual findings] |
+| Investigation Outcome | Local account creation activity was observed through Windows Security Event ID 4720, with corresponding telemetry reported in splunk |
 
 ### 6.3 Windows Security Event Analysis
 
@@ -135,8 +135,21 @@ The following security events were investigated:
   
 ### Analysis
 
-[Explain which events occurred, their timestamps,
-and how they relate to the account creation test.]
+Windows Security Event ID 4720 was observed
+during the investigation of local account
+creation activity on Target-PC.
+
+The event was associated with the creation
+of the local account NewLocalUser.
+
+Additional security events, including
+Event IDs 4624 and 4672, were also observed.
+
+These events provide authentication and
+privilege-related context. However, their
+relationship to the account creation activity
+requires correlation using timestamps,
+account details, and logon identifiers.
 
 ### 6.4 Splunk Investigation Results
 
@@ -154,10 +167,6 @@ index=* EventCode=4720
 - Account identified: [Enter account]
 - Log collection status: Confirmed 
   
-#### Analysis
-
-[Explain what appeared in Splunk and whether
-the results matched the Windows Event Viewer findings.]
 
 ### 6.5 Findings Conclusion
 
@@ -177,29 +186,128 @@ and highlight opportunities for improving security monitoring.
 
 ## 7. Evidence
 
-#### Evidence 1: Windows Event Viewer 
+The following screenshots provide supporting
+evidence collected during the investigation.
 
-![Windows Event Viewer showing account creation](../screenshots/event-4720.png)
+### 7.1 Windows Security Event ID 4720
 
-#### Evidence 2: Splunk Investigation
+../screenshots/event-4720.png
 
-![Splunk search results](.../screenshots/splunk-4720.png)
+**Observation:**
+
+Windows Security Event ID 4720 was observed
+during the investigation of the local account
+creation activity.
+
+### 7.2 Splunk Investigation Results
+
+../screenshots/splunk-4720.png
+
+**Observation:**
+
+The investigation identified account creation
+telemetry within the Splunk environment.
+
+The presence of the event demonstrates that
+relevant Windows security logs were available
+for centralized analysis.
+
 
 ## 8. Detection Recommendations
 
-<ul>
-  <li>Monitor unexpected local account creation.</li>
-  <li>Investigate account creation outside approved procedures.</li>
-  <li>Correlate account creation with other suspicious activity.</li>
-  <li>Review account privileges and athorization.</li>
-</ul>
+Based on the investigation, the following
+security monitoring recommendations are proposed:
 
+- Monitor Windows Security Event ID 4720 for
+  unexpected local account creation.
+
+- Investigate account creation activities
+  performed outside approved administrative procedures.
+
+- Correlate account creation events with
+  authentication and privilege-related events.
+
+- Review the permissions and privileges
+  assigned to newly created accounts.
+
+- Configure Splunk alerts for potentially
+  suspicious account creation activities.
+
+- Establish appropriate account creation
+  auditing and monitoring procedures.
+
+  
 ## 9. Lessons Learned 
-[explain what you observed and learned.]
+
+This investigation provided practical experience
+in analyzing Windows account creation activity
+within a controlled cybersecurity homelab.
+
+Key lessons included:
+
+- Understanding how Windows Security Event ID 4720
+  records user account creation activity.
+
+- Learning how account creation events can be
+  investigated using Windows Event Viewer.
+
+- Understanding the role of Splunk in centralized
+  security event monitoring.
+
+- Recognizing the importance of correlating
+  account creation events with authentication
+  and privilege-related events.
+
+- Understanding that individual Windows security
+  events do not necessarily indicate malicious activity.
+
+- Recognizing the importance of collecting
+  accurate timestamps, account information,
+  and supporting evidence during investigations.
+
+### Key Takeaway
+
+Effective detection of suspicious account creation
+requires appropriate auditing, centralized logging,
+and contextual analysis.
+
+Security analysts must distinguish legitimate
+administrative activity from potentially
+unauthorized account creation.
 
 ## 10. Investigation Conclusion
 
+The investigation examined local account creation
+activity associated with MITRE ATT&CK technique
+T1136.001 within a Windows 10 cybersecurity homelab.
 
+Windows Security Event ID 4720 was observed
+during the investigation and was associated
+with the creation of the account NewLocalUser
+on Target-PC.
+
+The investigation also identified relevant
+security telemetry within Splunk, demonstrating
+the availability of centralized event monitoring.
+
+Additional authentication and privilege-related
+events were observed, although further correlation
+is required to establish their relationship
+to the account creation activity.
+
+The investigation highlighted the importance
+of Windows security auditing, centralized log
+collection, event correlation, and evidence-based
+security analysis.
+
+### Final Outcome
+
+- Account creation activity: Confirmed
+- Windows Event ID 4720: Observed
+- Splunk log collection: Confirmed
+- Additional security events: Observed
+- Event correlation: Requires further validation
+- Investigation documentation: Completed
 
 
 

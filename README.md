@@ -74,7 +74,9 @@ The project also serves as a technical portfolio demonstrating practical cyberse
 - Log collection method: [Specify your actual configuration]
 
 ## Project Goals
+
 The primary objective of this project is to build and maintain a realistic cybersecurity homelab that simulates enterprise environments and supports hands-on learning in security operations, system administration, and threat detection.
+
 The goals of this project are to:
 - Design and deploy a secure virtualized lab environment.
 - Develop practical experience with Windows Server and Active Directory administration.
@@ -89,29 +91,27 @@ The goals of this project are to:
 ## Security Investigations
 
 This section documents security investigations
-conducted within the cybersecurity homelab.
+conducted within my Active Directory cybersecurity
+homelab using Atomic Red Team, Windows Security
+Event Logs, and Splunk SIEM.
 
-The investigations focus on understanding
-MITRE ATT&CK techniques, analyzing Windows
-security events, and developing practical
-threat detection skills.
+### Completed Investigations
 
-| MITRE ATT&CK ID | Technique | Investigation |
-|----------------|-----------|---------------|
-| T1136.001 | Create Account: Local Account | reports/investigation-t1136-001.md |
-| T1134.001 | Access Token Manipulation: Token Impersonation/Theft | reports/investigation-t1134-001.md |
+| MITRE ATT&CK ID | Technique | Investigation Report |
+|----------------|-----------|----------------------|
+| T1136.001 | Create Account: Local Account | [View Investigation](reports/investigation-t1136-001.md) |
 
 ### Investigation Methodology
 
 Each investigation follows a structured process:
 
-1. Define the security investigation objective.
-2. Prepare the controlled lab environment.
-3. Execute the authorized security test.
-4. Collect relevant Windows security events.
-5. Investigate the generated telemetry using Splunk.
-6. Document findings and supporting evidence.
-7. Identify detection opportunities.
+1. Identify the MITRE ATT&CK technique.
+2. Prepare the controlled testing environment.
+3. Execute the Atomic Red Team test.
+4. Collect Windows security events.
+5. Investigate the events using Splunk.
+6. Correlate security events with observed activity.
+7. Document findings and supporting evidence.
 8. Recommend appropriate security controls.
 9. Record lessons learned.
 

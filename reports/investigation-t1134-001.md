@@ -5,6 +5,7 @@
 - Technique ID: T1134.001
 - Technique Name: Access Token Manipulation: Token Impersonation/Theft
 - Tactic: Defense Evasion and Privilege Escalation
+- Framework: MITRE ATT&CK
 
 ## Investigation Objective
 

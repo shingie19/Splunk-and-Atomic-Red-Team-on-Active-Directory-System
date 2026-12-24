@@ -100,6 +100,7 @@ Event Logs, and Splunk SIEM.
 | MITRE ATT&CK ID | Technique | Investigation Report |
 |----------------|-----------|----------------------|
 | T1136.001 | Create Account: Local Account | [View Investigation](reports/investigation-t1136-001.md) |
+| T1134.001 | Create Account: Local Account | [View Investigation](reports/investigation-t1134-001.md) |
 
 ### Investigation Methodology
 

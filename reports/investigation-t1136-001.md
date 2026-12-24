@@ -39,17 +39,17 @@ and how they can be investigated using Splunk.
 | Test Identifier | bc8be0ac-475c-4fbf-9b1d-9fffd77afbde |
 | Test Result | Local account creation observed; Event ID 4720 identified |
 
-### Excution Procedure
+### Execution Procedure
 
 1. Prepared the Windows 10 virtual machine(Target-PC)for security testing.
-2. Used Atomic Red Team to simulate local user account named NewLocalUser.
+2. Executed the Atomic Red Team test "Create a new user in PowerShell" to simulate the creation of a local Windows user account named NewLocalUser.
 3. Investigated the creation of the local user account named NewLocalUser.
 4. Opened Windows Event Viewer and examined Windows Security Logs for Event ID 4720.
 5. Identified Event ID 4720 associated with the creation of NewLocalUser.
 6. Examined additional security events, including Events IDs 4624 and 4672.
 7. Accessed Splunk and searched for Windows Security Event ID 4720.
 8. Confirmed that relevant account creation telemetry was available in Splunk.
-9. Record the findings for further investigation and documentation.
+9. Record the investigation findings and supporting evidence for documentation and further analysis.
 
 ### Test Outcome
 
@@ -83,7 +83,9 @@ that a user account was created.
 The investigation examines whether this event
 was generated and collected during testing.
 
-Also search for the account name which is NewLocalUser.
+1. The investigation also searched for the account name.
+2. NewLocalUser to correlate account creation activity.
+3. With the corresponding Windows Security Events.
 
 ## 5. Splunk Investigation
 
@@ -107,7 +109,7 @@ Splunk was used to investigate whether the relevant security events were success
 
 | Field | Observation |
 |-------|-------------|
-| Investigation Date | 10/12/26 |
+| Investigation Date | 10 December 2026 |
 | Hostname | Target-PC |
 | Operating System | Windows 10  |
 | MITRE ATT&CK Technique | T1136.001 |
@@ -155,19 +157,18 @@ account details, and logon identifiers.
 
 #### Search Query
 
-```spl
+```
 index=* EventCode=4720
 ```
 
 #### Findings
 
-- Search time range: [Enter time range]
-- Events returned: [Enter number]
-- Source hostname: [Enter hostname]
-- Account identified: [Enter account]
+- Search time range: 12:14 to 12:15
+- Events returned: 4
+- Source hostname: Target-PC
+- Account identified: NewLocalUser
 - Log collection status: Confirmed 
   
-
 ### 6.5 Findings Conclusion
 
 The investigation examined Windows account creation
@@ -178,7 +179,7 @@ The investigation findings were:
 - Account creation activity: Confirmed 
 - Windows Security Event 4720: Observed
 - Splunk event collection: Confirmed 
-- Security monitoring gaps: [Describe any identified gaps]
+- Security monitoring gaps: No specific monitoring gaps have been confirmed during this investigation. Further validation is required to assess alerting and event correlation capabilities.
   
 These findings provide insight into the visibility
 of account creation activity within the homelab
@@ -191,7 +192,7 @@ evidence collected during the investigation.
 
 ### 7.1 Windows Security Event ID 4720
 
-../screenshots/event-4720.png
+![Windows Event Viewer showing Event ID 4720](../screenshots/event-4720.png)
 
 **Observation:**
 
@@ -201,7 +202,7 @@ creation activity.
 
 ### 7.2 Splunk Investigation Results
 
-../screenshots/splunk-4720.png
+![Windows Event Viewer showing Event ID 4720](../screenshots/splunk-4720.png)
 
 **Observation:**
 
@@ -307,7 +308,7 @@ security analysis.
 - Splunk log collection: Confirmed
 - Additional security events: Observed
 - Event correlation: Requires further validation
-- Investigation documentation: Completed
+- Investigation documentation: In progress (pending final verification and Splunk search deatils). 
 
 
 

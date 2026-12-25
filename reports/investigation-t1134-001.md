@@ -31,8 +31,41 @@ and what telemetry is available for investigation.
 
 ## 3. Test Execution
 
-[Document the actual Atomic Red Team test.]
+### Test Information
 
+| Field | Details |
+|---|---|
+| Technique ID | T1134.001 |
+| Technique Name | Access Token Manipulation: Token Impersonation/Theft |
+| Testing Framework | Atomic Red Team |
+| Test Name | [Enter exact test name] |
+| Test GUID | [Enter test GUID] |
+| Test Number | [Enter test number] |
+| Target Machine | [Enter hostname] |
+| Execution Date | [Enter date] |
+| Execution Result | [Successful / Failed / Partially successful] |
+
+### Execution Procedure
+
+1. Prepared the Windows test environment.
+2. Identified the Atomic Red Team test associated with T1134.001.
+3. Executed the selected test in the controlled homelab.
+4. Examined Windows Security Event Logs.
+5. Investigated relevant security events using Splunk.
+6. Collected supporting evidence.
+7. Documented the investigation findings.
+
+### Test Outcome
+
+[Describe what actually happened during execution.]
+
+Include:
+
+- Whether the test executed successfully.
+- Whether access token manipulation was demonstrated.
+- Any errors encountered.
+- Whether relevant security telemetry was generated.
+  
 ## 4. Expected Security Events
 
 Potentially relevant Windows security events include:

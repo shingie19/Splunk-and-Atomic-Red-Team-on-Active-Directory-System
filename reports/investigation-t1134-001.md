@@ -18,10 +18,16 @@ and what telemetry is available for investigation.
 
 ## 2. Lab Environment
 
-- Windows: [Specify tested machine]
-- SIEM: Splunk
-- Endpoint Monitoring: [Specify configured tools]
-- Testing Framework: Atomic Red Team
+| Component | Configuration |
+|---|---|
+| Target Machine | Target-PC |
+| Operating System | Windows 10 |
+| Domain Membership | BlueStone |
+| SEIM Platform | Splunk |
+| Endpoint Monitoring | Windows Event Logs and Sysmon |
+| Testing Framework | Atomic Red Team |
+| Test Execution Date | 10 December 2026 |
+| MITRE ATT&CK Technique | T1134.001 |
 
 ## 3. Test Execution
 

@@ -98,7 +98,6 @@ auditing configuration and monitoring tools
 deployed in the lab.
 
 ## 5. Splunk Investigation
-## 5. Splunk Investigation
 
 ### Investigation Objective
 
@@ -150,8 +149,6 @@ to the test execution.]
 
 Note that the presence of privileged logon
 events alone does not prove token impersonation.
-
-## 6. Investigation Findings
 
 ## 6. Investigation Findings
 

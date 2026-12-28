@@ -26,7 +26,7 @@ and what telemetry is available for investigation.
 | SEIM Platform | Splunk |
 | Endpoint Monitoring | Windows Event Logs and Sysmon |
 | Testing Framework | Atomic Red Team |
-| Test Execution Date | 10 December 2026 |
+| Test Execution Date | 27 December 2026 |
 | MITRE ATT&CK Technique | T1134.001 |
 
 ## 3. Test Execution
@@ -36,14 +36,14 @@ and what telemetry is available for investigation.
 | Field | Details |
 |---|---|
 | Technique ID | T1134.001 |
-| Technique Name | Access Token Manipulation: Token Impersonation/Theft |
+| Technique Name | Access Token Manipulation: Token Impersonation/Theft T1134.001 |
 | Testing Framework | Atomic Red Team |
-| Test Name | [Enter exact test name] |
-| Test GUID | [Enter test GUID] |
-| Test Number | [Enter test number] |
-| Target Machine | [Enter hostname] |
-| Execution Date | [Enter date] |
-| Execution Result | [Successful / Failed / Partially successful] |
+| Test Name | Juicy Potato |
+| Test GUID | f095e373-b936-4eb4-8d22-f47ccbfbe64a |
+| Test Number | 5 |
+| Target Machine | Target-PC |
+| Execution Date | 28 December 2026 |
+| Execution Result | Successful |
 
 ### Execution Procedure
 
@@ -166,17 +166,17 @@ and available for analysis in Splunk.
 
 | Field | Observation |
 |---|---|
-| Investigation Date | [Enter date] |
-| Target Hostname | [Enter hostname] |
-| Operating System | [Enter Windows version] |
+| Investigation Date | 28 December 2026 |
+| Target Hostname | Target-PC |
+| Operating System | Windows 10 |
 | MITRE ATT&CK Technique | T1134.001 |
 | Testing Framework | Atomic Red Team |
-| Test Name | [Enter test name] |
+| Test Name | Access Token Manipulation: Token Impersonation/Theft T1134.001 |
 | Test GUID | [Enter GUID] |
 | Test Execution Result | [Enter result] |
-| Event Timestamp | [Enter timestamp and timezone] |
+| Event Timestamp | 02:23 UTC+02:00 |
 | Account Investigated | [Enter account] |
-| Splunk Log Collection | [Confirmed / Not confirmed] |
+| Splunk Log Collection | Confirmed  |
 | Token Impersonation Evidence | Pending verification |
 
 ### 6.3 Windows Security Event Analysis
@@ -191,11 +191,11 @@ considered during the investigation:
   
 ### Observations
 
-- Event ID 4624: [Observed / Not observed]
-- Event ID 4672: [Observed / Not observed]
-- Event ID 4688: [Observed / Not observed]
-- Event ID 4673: [Observed / Not observed]
-- Event ID 4674: [Observed / Not observed]
+- Event ID 4624: Observed 
+- Event ID 4672: Observed 
+- Event ID 4688: Not observed
+- Event ID 4673: Not observed
+- Event ID 4674: Not observed
   
 ### Analysis
 

@@ -146,7 +146,7 @@ index=* EventCode=4673
 
 | Field | Observation |
 |---|---|
-| Search Time Range | 02:23 - 02:25 UTC+02:00 |
+| Search Time Range | 02:23 - 03:00 UTC+02:00 |
 | Hostname | Target-PC |
 | Events Identified | 4624 , 4672 |
 | Relevant Processes | [Enter process names] |

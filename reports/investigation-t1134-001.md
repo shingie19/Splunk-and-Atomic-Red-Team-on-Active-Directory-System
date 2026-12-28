@@ -23,10 +23,10 @@ and what telemetry is available for investigation.
 | Target Machine | Target-PC |
 | Operating System | Windows 10 |
 | Domain Membership | BlueStone |
-| SEIM Platform | Splunk |
+| SIEM Platform | Splunk |
 | Endpoint Monitoring | Windows Event Logs and Sysmon |
 | Testing Framework | Atomic Red Team |
-| Test Execution Date | 27 December 2026 |
+| Test Execution Date | 28 December 2026 |
 | MITRE ATT&CK Technique | T1134.001 |
 
 ## 3. Test Execution
@@ -57,14 +57,25 @@ and what telemetry is available for investigation.
 
 ### Test Outcome
 
-[Describe what actually happened during execution.]
+The Atomic Red Team test named Juicy Potato
+was executed successfully on the Windows 10
+machine Target-PC.
 
-Include:
+The test was performed within the controlled
+BlueStone Active Directory homelab environment.
+The successful execution was recorded as part
+of the investigation into MITRE ATT&CK
+technique T1134.001.
 
-- Whether the test executed successfully.
-- Whether access token manipulation was demonstrated.
-- Any errors encountered.
-- Whether relevant security telemetry was generated.
+Windows Security Event IDs 4624 and 4672
+were subsequently observed during log analysis.
+However, further correlation is required
+to determine whether these events were directly
+associated with the test execution.
+
+The available evidence does not yet establish
+whether token impersonation was independently
+confirmed through endpoint telemetry.
   
 ## 4. Expected Security Events
 
@@ -135,9 +146,9 @@ index=* EventCode=4673
 
 | Field | Observation |
 |---|---|
-| Search Time Range | [Enter actual time range] |
+| Search Time Range | 02:23 - 02:25 UTC+02:00 |
 | Hostname | Target-PC |
-| Events Identified | [Enter observed event IDs] |
+| Events Identified | 4624 , 4672 |
 | Relevant Processes | [Enter process names] |
 | Relevant Accounts | [Enter account names] |
 | Investigation Outcome | [Enter actual findings] |
@@ -171,9 +182,9 @@ and available for analysis in Splunk.
 | Operating System | Windows 10 |
 | MITRE ATT&CK Technique | T1134.001 |
 | Testing Framework | Atomic Red Team |
-| Test Name | Access Token Manipulation: Token Impersonation/Theft T1134.001 |
-| Test GUID | [Enter GUID] |
-| Test Execution Result | [Enter result] |
+| Test Name | Juicy Potato |
+| Test GUID | f095e373-b936-4eb4-8d22-f47ccbfbe64a |
+| Test Execution Result | Successful |
 | Event Timestamp | 02:23 UTC+02:00 |
 | Account Investigated | [Enter account] |
 | Splunk Log Collection | Confirmed  |
@@ -199,11 +210,31 @@ considered during the investigation:
   
 ### Analysis
 
-[Explain which events were observed and how
-their timestamps, account details, and process
-information relate to the Atomic Red Team test.]
-The presence of these events does not independently
-confirm token impersonation.
+During the investigation, Windows Security
+Event IDs 4624 and 4672 were observed.
+
+Event ID 4624 indicates successful logon
+activity, while Event ID 4672 indicates
+that special privileges were assigned
+to a new logon session.
+
+Events 4688, 4673, and 4674 were not
+observed in the reviewed telemetry.
+
+The absence of these events does not
+necessarily indicate that the associated
+activities did not occur.
+
+Event availability may depend on Windows
+audit policy configuration, event collection,
+and the monitoring tools deployed.
+
+Further investigation is required to
+correlate the observed authentication
+events with the Atomic Red Team execution.
+
+The observed events alone do not
+independently confirm token impersonation.
 
 ### 6.4 Splunk Investigation Results
 
@@ -225,25 +256,26 @@ homelab environment.
 
 ### Confirmed Findings
 
+- Atomic Red Team test execution: Successful
 - Target machine: Target-PC
 - Operating system: Windows 10
-- Testing framework: Atomic Red Team
-- Test execution: Successful
+- Windows Event ID 4624: Observed
+- Windows Event ID 4672: Observed
+- Splunk log collection: Reported as confirmed
+  
+### Events Not Observed 
 
-### Pending Investigation
+- Windows Event ID 4688
+- Windows Event ID 4673
+- Windows Event ID 4674
 
-- Identification of relevant Windows Security Events.
-- Verification of event collection in Splunk.
-- Correlation of authentication and process activity.
-- Assessment of evidence supporting token impersonation.
-- Identification of security monitoring gaps.
+### Further Investigation Required 
 
-### Preliminary Conclusion
-
-The test execution was successful. However,
-additional log analysis is required to determine
-which security events were generated and whether
-the activity was observable through Splunk.
+- Correlate authentication events with test execution.
+- Identify relevant process activity
+- Examine available Sysmon telemetry.
+- Determine whether token impersonation was demonstrated.
+- Asses security monitoring gaps.
 
 ## 7. Evidence
 
@@ -276,7 +308,7 @@ examined during the investigation.
 
 **Observation:**
 
-[Record the actual Event IDs observed.]
+1. Windows Security Event IDs 4624 and 4672 were observed during the investigation. 
 
 ### 7.3 Splunk Investigation Results
 
